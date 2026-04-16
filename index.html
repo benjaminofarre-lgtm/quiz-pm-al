@@ -1,0 +1,838 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Quiz — Simulado PM-AL 2026</title>
+    <style>
+        body { font-family: sans-serif; background: #f4f4f9; margin: 0; padding: 20px; display: flex; flex-direction: column; align-items: center; min-height: 100vh; box-sizing: border-box; }
+        .app-header { width: 100%; max-width: 720px; display: flex; justify-content: space-between; align-items: center; margin-bottom: 12px; flex-wrap: wrap; gap: 10px; }
+        .app-header h1 { margin: 0; font-size: 1.25rem; color: #333; }
+        #quiz-container { background: white; padding: 30px; border-radius: 8px; box-shadow: 0 4px 10px rgba(0,0,0,0.1); max-width: 720px; width: 100%; box-sizing: border-box; }
+        .quiz-fullscreen { position: fixed !important; top: 0 !important; left: 0 !important; width: 100% !important; height: 100% !important; max-width: 100% !important; margin: 0 !important; border-radius: 0 !important; z-index: 99999 !important; overflow-y: auto !important; padding: 20px !important; box-sizing: border-box !important; }
+        .progresso { color: #888; font-size: 0.85em; margin-bottom: 8px; }
+        .materia { color: #666; font-size: 0.9em; text-transform: uppercase; font-weight: bold; }
+        .pergunta { font-size: 1.1em; margin: 15px 0; font-weight: bold; white-space: pre-wrap; line-height: 1.45; }
+        .fonte { font-size: 0.8em; color: #888; margin-top: 12px; }
+        .opcoes { display: flex; flex-direction: column; gap: 10px; }
+        button { padding: 12px; border: 1px solid #ddd; border-radius: 5px; cursor: pointer; background: #fff; text-align: left; transition: 0.3s; }
+        button:hover:not(:disabled) { background: #e9ecef; }
+        .correta { background: #d4edda !important; border-color: #c3e6cb !important; color: #155724; }
+        .errada { background: #f8d7da !important; border-color: #f5c6cb !important; color: #721c24; }
+        #proxima { margin-top: 20px; background: #007bff; color: white; border: none; width: 100%; text-align: center; display: none; }
+        #proxima:hover:not(:disabled) { background: #0056b3; }
+        #resultado { font-weight: bold; margin-top: 15px; }
+        .aviso-dados { background: #fff3cd; border: 1px solid #ffc107; padding: 12px; border-radius: 6px; color: #856404; }
+        .resultado-final .percentual { font-size: 2rem; font-weight: bold; color: #007bff; margin: 12px 0; }
+        .resultado-final .nota-pontuacao { font-size: 0.9rem; color: #555; margin-top: 8px; line-height: 1.45; }
+        .ranking-form { margin: 20px 0; padding: 16px; background: #f8f9fa; border-radius: 8px; border: 1px solid #e9ecef; }
+        .ranking-form label { display: block; font-weight: bold; margin-bottom: 6px; color: #444; }
+        .ranking-form input[type="text"] { width: 100%; max-width: 320px; padding: 10px 12px; border: 1px solid #ccc; border-radius: 5px; font-size: 1rem; box-sizing: border-box; }
+        .ranking-form .acoes-form { margin-top: 12px; display: flex; flex-wrap: wrap; gap: 10px; align-items: center; }
+        .btn-salvar { padding: 10px 18px; background: #28a745; color: #fff; border: none; border-radius: 5px; cursor: pointer; font-size: 0.95rem; }
+        .btn-salvar:hover { background: #218838; }
+        .msg-salvo { color: #155724; font-size: 0.9rem; margin-top: 8px; }
+        .ranking-section { margin-top: 24px; }
+        .ranking-section h3 { margin-bottom: 10px; color: #333; font-size: 1.1rem; }
+        .tabela-ranking { width: 100%; border-collapse: collapse; font-size: 0.9rem; }
+        .tabela-ranking th, .tabela-ranking td { border: 1px solid #dee2e6; padding: 8px 10px; text-align: left; }
+        .tabela-ranking th { background: #e9ecef; font-weight: 600; }
+        .tabela-ranking tbody tr:nth-child(even) { background: #f8f9fa; }
+        .tabela-ranking .num { text-align: center; width: 2.5rem; }
+        .tabela-ranking .pct { text-align: right; font-weight: 600; }
+        .btn-secundario { padding: 8px 14px; background: #fff; color: #6c757d; border: 1px solid #ced4da; border-radius: 5px; cursor: pointer; font-size: 0.85rem; text-align: center; }
+        .btn-secundario:hover { background: #e9ecef; }
+        .ranking-vazio { color: #888; font-style: italic; }
+        .acoes-questao { margin-top: 16px; padding-top: 12px; border-top: 1px solid #eee; }
+        .btn-anular { padding: 10px 14px; background: #fff; color: #856404; border: 1px solid #ffc107; border-radius: 5px; font-size: 0.9rem; text-align: center; width: 100%; max-width: 280px; }
+        .btn-anular:hover:not(:disabled) { background: #fff3cd; }
+        .btn-anular:disabled { opacity: 0.5; cursor: not-allowed; }
+        .btn-admin { padding: 8px 14px; background: #343a40; color: #fff; border: none; border-radius: 5px; cursor: pointer; font-size: 0.85rem; text-align: center; }
+        .btn-admin:hover { background: #23272b; }
+        .modal { position: fixed; inset: 0; background: rgba(0,0,0,0.45); display: none; align-items: center; justify-content: center; z-index: 1000; padding: 16px; box-sizing: border-box; }
+        .modal.aberto { display: flex; }
+        .modal-conteudo { background: #fff; border-radius: 10px; max-width: 640px; width: 100%; max-height: 90vh; overflow: auto; padding: 24px; box-shadow: 0 8px 32px rgba(0,0,0,0.2); }
+        .modal-conteudo h2 { margin-top: 0; font-size: 1.2rem; }
+        .modal-conteudo label { display: block; font-weight: 600; margin: 12px 0 4px; }
+        .modal-conteudo input[type="text"], .modal-conteudo input[type="password"] { width: 100%; max-width: 100%; padding: 10px; border: 1px solid #ccc; border-radius: 5px; box-sizing: border-box; }
+        .modal-erro { color: #c00; font-size: 0.9rem; margin-top: 8px; }
+        .modal-ajuda { font-size: 0.8rem; color: #666; margin-top: 16px; line-height: 1.4; }
+        .tabela-anulacoes { width: 100%; border-collapse: collapse; font-size: 0.85rem; margin-top: 12px; }
+        .tabela-anulacoes th, .tabela-anulacoes td { border: 1px solid #dee2e6; padding: 8px; text-align: left; }
+        .tabela-anulacoes th { background: #f1f3f5; }
+        .tabela-anulacoes .n { text-align: center; width: 2rem; }
+        .tabela-anulacoes .cnt { text-align: right; font-weight: 600; }
+        .modal-btns { margin-top: 16px; display: flex; flex-wrap: wrap; gap: 10px; }
+        .secao-repor-anulacao { margin-top: 28px; padding: 16px; background: #f0f4f8; border-radius: 8px; border: 1px solid #d0d8e0; }
+        .secao-repor-anulacao h3 { margin-top: 0; font-size: 1.05rem; color: #2c3e50; }
+        .secao-repor-anulacao .ajuda-anulacao { font-size: 0.88rem; color: #555; margin-bottom: 12px; line-height: 1.45; }
+        .lista-repor-item { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 10px; padding: 10px 12px; margin-bottom: 8px; background: #fff; border: 1px solid #dee2e6; border-radius: 6px; }
+        .lista-repor-item .rotulo { font-weight: 600; color: #333; }
+        .lista-repor-item .badge-sessao { font-size: 0.75rem; background: #ffc107; color: #533; padding: 2px 8px; border-radius: 4px; font-weight: 600; }
+        .btn-remover-anulacao { padding: 6px 12px; font-size: 0.85rem; background: #17a2b8; color: #fff; border: none; border-radius: 5px; cursor: pointer; text-align: center; }
+        .btn-remover-anulacao:hover { background: #138496; }
+
+        /* Otimizações de layout para mobile (High Density) */
+        @media (max-width: 600px) {
+            body { padding: 8px; }
+            .app-header { margin-bottom: 8px; gap: 6px; }
+            .app-header h1 { font-size: 1.1rem; }
+            .btn-admin { padding: 6px 8px; font-size: 0.8rem; }
+            #quiz-container { padding: 12px; }
+            .quiz-fullscreen { padding: 8px !important; }
+            #btn-abrir-nova-aba { padding: 14px !important; font-size: 1rem !important; margin-bottom: 12px !important; }
+            .progresso { font-size: 0.75rem; margin-bottom: 2px; }
+            .materia { font-size: 0.75rem; }
+            .pergunta { font-size: 0.95rem; margin: 8px 0; line-height: 1.35; }
+            h2 { font-size: 1.1rem; margin-bottom: 6px; margin-top: 0; }
+            .opcoes { gap: 6px; }
+            button { padding: 8px 10px; font-size: 0.9rem; line-height: 1.25; }
+            #proxima { margin-top: 10px; padding: 8px; font-size: 0.95rem; }
+            .acoes-questao { margin-top: 10px; padding-top: 8px; }
+            .btn-anular { padding: 8px; font-size: 0.85rem; }
+            .resultado-final .percentual { font-size: 1.4rem; margin: 6px 0; }
+            .modal-conteudo { padding: 16px; }
+            .modal-btns { gap: 6px; }
+        }
+    </style>
+</head>
+<body>
+
+<header class="app-header">
+    <h1>Quiz — Simulado PM-AL 2026</h1>
+    <button type="button" class="btn-admin" id="btn-abrir-admin">Área administrativa</button>
+</header>
+
+<div id="quiz-container">
+    <button type="button" onclick="ativarTelaCheia()" id="btn-abrir-nova-aba" style="width: 100%; margin-bottom: 20px; font-weight: bold; background-color: #28a745; color: white; border: none; padding: 16px; border-radius: 8px; font-size: 1.1rem; cursor: pointer; box-shadow: 0 4px 6px rgba(0,0,0,0.1); transition: background-color 0.3s;">📱 Tocar aqui para TELA CHEIA</button>
+    <div id="quiz-content">
+        <div class="progresso" id="progresso"></div>
+        <div class="materia" id="materia">Carregando…</div>
+        <div class="pergunta" id="pergunta">Aguarde um momento.</div>
+        <div class="opcoes" id="opcoes"></div>
+        <div class="fonte" id="fonte"></div>
+        <div class="acoes-questao">
+            <button type="button" class="btn-anular" id="btn-anular" title="Não altera a pontuação (nem soma nem desconta). Deixa de aparecer nos próximos simulados neste navegador.">Anular esta questão</button>
+        </div>
+        <div id="resultado"></div>
+        <button type="button" id="proxima">Próxima questão</button>
+    </div>
+</div>
+
+<div id="modal-admin" class="modal" role="dialog" aria-modal="true" aria-labelledby="titulo-modal-admin">
+    <div class="modal-conteudo">
+        <h2 id="titulo-modal-admin">Área administrativa</h2>
+        <div id="admin-login">
+            <p>Entre para ver quantas vezes cada questão foi <strong>anulada por todos os utilizadores</strong> (dados na nuvem), quando o Firebase estiver configurado; caso contrário, vê-se só o registo deste navegador.</p>
+            <label for="admin-usuario">Utilizador</label>
+            <input type="text" id="admin-usuario" autocomplete="username">
+            <label for="admin-senha">Senha</label>
+            <input type="password" id="admin-senha" autocomplete="current-password">
+            <div class="modal-erro" id="admin-login-erro" style="display:none;"></div>
+            <div class="modal-btns">
+                <button type="button" class="btn-salvar" id="admin-entrar">Entrar</button>
+                <button type="button" class="btn-secundario" id="admin-fechar-login">Fechar</button>
+            </div>
+            <p class="modal-ajuda"><strong>Nota:</strong> totais globais usam Firebase Firestore (veja <code>FIREBASE_QUIZ</code> em <code>index.html</code> e faça <code>firebase deploy</code> das regras). Credenciais de login: <code>CONFIG_ADMIN_*</code> no mesmo ficheiro.</p>
+        </div>
+        <div id="admin-painel" style="display:none;">
+            <p id="admin-subtitulo-anulacoes">Questões mais vezes anuladas.</p>
+            <table class="tabela-anulacoes" aria-label="Estatísticas de anulações">
+                <thead><tr><th class="n">#</th><th>N.º original da questão</th><th class="cnt">Vezes anulada</th></tr></thead>
+                <tbody id="admin-tbody-anulacoes"></tbody>
+            </table>
+            <div class="modal-btns">
+                <button type="button" class="btn-secundario" id="admin-atualizar-stats">Atualizar lista</button>
+                <button type="button" class="btn-secundario" id="admin-zerar-stats">Zerar estatísticas (só local)</button>
+                <button type="button" class="btn-secundario" id="admin-sair">Sair</button>
+                <button type="button" class="btn-secundario" id="admin-fechar-painel">Fechar</button>
+            </div>
+        </div>
+    </div>
+</div>
+
+<script src="https://www.gstatic.com/firebasejs/10.14.1/firebase-app-compat.js"></script>
+<script src="https://www.gstatic.com/firebasejs/10.14.1/firebase-firestore-compat.js"></script>
+<script src="questoes-data.js"></script>
+<script>
+    /* Altere estas credenciais antes de usar em produção */
+    var CONFIG_ADMIN_USUARIO = 'admin';
+    var CONFIG_ADMIN_SENHA = 'sed2026';
+
+    /**
+     * Totais globais de anulações (todos os utilizadores / dispositivos).
+     * 1) Crie projeto em https://console.firebase.google.com → Firestore Database
+     * 2) Copie a configuração da Web App e preencha abaixo; defina ativo: true
+     * 3) firebase deploy --only firestore:rules
+     */
+    var FIREBASE_QUIZ = {
+        ativo: false,
+        colecaoAnulacoes: 'quiz_anulacoes',
+        config: {
+            apiKey: '',
+            authDomain: '',
+            projectId: '',
+            storageBucket: '',
+            messagingSenderId: '',
+            appId: ''
+        }
+    };
+
+    var _quizFirestoreDb = null;
+
+    function firebaseQuizPronto() {
+        if (!FIREBASE_QUIZ || !FIREBASE_QUIZ.ativo) return false;
+        var c = FIREBASE_QUIZ.config || {};
+        if (!c.projectId || !c.apiKey) return false;
+        return typeof firebase !== 'undefined' && !!firebase.firestore;
+    }
+
+    function obterFirestoreQuiz() {
+        if (!firebaseQuizPronto()) return null;
+        if (_quizFirestoreDb) return _quizFirestoreDb;
+        try {
+            if (!firebase.apps.length) {
+                firebase.initializeApp(FIREBASE_QUIZ.config);
+            }
+            _quizFirestoreDb = firebase.firestore();
+            return _quizFirestoreDb;
+        } catch (e) {
+            console.warn('Firebase quiz:', e);
+            return null;
+        }
+    }
+
+    var PERGUNTAS_POR_SIMULADO = 25;
+    var STORAGE_RANKING = 'quiz_simulado_ranking_v1';
+    var STORAGE_BLACKLIST = 'quiz_questoes_anuladas_v1';
+    var STORAGE_ANULACOES_STATS = 'quiz_anulacoes_contagem_v1';
+    var SESSION_ADMIN = 'quiz_admin_sessao_ok';
+
+    function embaralhar(arr) {
+        var a = arr.slice();
+        var i, j, t;
+        for (i = a.length - 1; i > 0; i--) {
+            j = Math.floor(Math.random() * (i + 1));
+            t = a[i];
+            a[i] = a[j];
+            a[j] = t;
+        }
+        return a;
+    }
+
+    function lerBlacklist() {
+        try {
+            var s = localStorage.getItem(STORAGE_BLACKLIST);
+            if (!s) return [];
+            var arr = JSON.parse(s);
+            if (!Array.isArray(arr)) return [];
+            return arr.map(function (x) { return Number(x); }).filter(function (n) { return !isNaN(n); });
+        } catch (e) {
+            return [];
+        }
+    }
+
+    function gravarBlacklist(arr) {
+        var unicos = [];
+        arr.forEach(function (n) {
+            n = Number(n);
+            if (isNaN(n) || unicos.indexOf(n) >= 0) return;
+            unicos.push(n);
+        });
+        localStorage.setItem(STORAGE_BLACKLIST, JSON.stringify(unicos));
+    }
+
+    function adicionarQuestaoAnulada(numeroOriginal) {
+        var b = lerBlacklist();
+        var n = Number(numeroOriginal);
+        if (isNaN(n) || b.indexOf(n) >= 0) return;
+        b.push(n);
+        gravarBlacklist(b);
+    }
+
+    function incrementarContagemAnulacao(numeroOriginal) {
+        var o = {};
+        try {
+            var s = localStorage.getItem(STORAGE_ANULACOES_STATS);
+            if (s) {
+                o = JSON.parse(s);
+                if (typeof o !== 'object' || o === null || Array.isArray(o)) o = {};
+            }
+        } catch (e) {
+            o = {};
+        }
+        var k = String(numeroOriginal);
+        o[k] = (Number(o[k]) || 0) + 1;
+        localStorage.setItem(STORAGE_ANULACOES_STATS, JSON.stringify(o));
+
+        var db = obterFirestoreQuiz();
+        if (!db) return;
+        var col = FIREBASE_QUIZ.colecaoAnulacoes || 'quiz_anulacoes';
+        db.collection(col).doc(k).set(
+            { total: firebase.firestore.FieldValue.increment(1) },
+            { merge: true }
+        ).catch(function (err) {
+            console.warn('Firestore increment anulação:', err);
+        });
+    }
+
+    function lerContagensAnulacao() {
+        try {
+            var s = localStorage.getItem(STORAGE_ANULACOES_STATS);
+            if (!s) return {};
+            var o = JSON.parse(s);
+            return typeof o === 'object' && o !== null && !Array.isArray(o) ? o : {};
+        } catch (e) {
+            return {};
+        }
+    }
+
+    function gravarContagensAnulacao(o) {
+        localStorage.setItem(STORAGE_ANULACOES_STATS, JSON.stringify(o || {}));
+    }
+
+    function removerQuestaoDaBlacklist(numeroOriginal) {
+        var n = Number(numeroOriginal);
+        if (isNaN(n)) return;
+        var nova = lerBlacklist().filter(function (x) { return Number(x) !== n; });
+        gravarBlacklist(nova);
+    }
+
+    function decrementarContagemAnulacao(numeroOriginal) {
+        var o = lerContagensAnulacao();
+        var k = String(numeroOriginal);
+        var v = (Number(o[k]) || 0) - 1;
+        if (v <= 0) delete o[k];
+        else o[k] = v;
+        gravarContagensAnulacao(o);
+
+        var db = obterFirestoreQuiz();
+        if (!db) return;
+        var col = FIREBASE_QUIZ.colecaoAnulacoes || 'quiz_anulacoes';
+        db.collection(col).doc(k).set(
+            { total: firebase.firestore.FieldValue.increment(-1) },
+            { merge: true }
+        ).catch(function (err) {
+            console.warn('Firestore decrement anulação:', err);
+        });
+    }
+
+    function montarSecaoRemoverAnulacao() {
+        var alvo = document.getElementById('lista-remover-anulacao');
+        if (!alvo) return;
+        var nums = lerBlacklist().slice().sort(function (a, b) { return a - b; });
+        alvo.innerHTML = '';
+        if (nums.length === 0) {
+            alvo.innerHTML = '<p class="ranking-vazio">Nenhuma questão anulada neste navegador. Nada a repor.</p>';
+            return;
+        }
+        nums.forEach(function (num) {
+            var foiNestaSessao = numsAnuladosNaSessao.indexOf(num) >= 0;
+            var div = document.createElement('div');
+            div.className = 'lista-repor-item';
+            div.innerHTML =
+                '<span class="rotulo">Questão original n.º ' + num + '</span>' +
+                (foiNestaSessao ? '<span class="badge-sessao">Neste simulado</span>' : '') +
+                '<button type="button" class="btn-remover-anulacao" data-num="' + num + '">Remover anulação</button>';
+            alvo.appendChild(div);
+        });
+        alvo.querySelectorAll('.btn-remover-anulacao').forEach(function (btn) {
+            btn.onclick = function () {
+                var n = Number(btn.getAttribute('data-num'));
+                if (isNaN(n)) return;
+                if (!confirm('Remover a anulação da questão ' + n + '?\n\nEla voltará a poder sair nos próximos simulados neste navegador. A contagem administrativa (global, se Firebase ativo) diminui em 1.')) return;
+                removerQuestaoDaBlacklist(n);
+                decrementarContagemAnulacao(n);
+                var idx = numsAnuladosNaSessao.indexOf(n);
+                if (idx >= 0) numsAnuladosNaSessao.splice(idx, 1);
+                montarSecaoRemoverAnulacao();
+                var msg = document.getElementById('msg-salvo');
+                if (msg) {
+                    msg.textContent = 'Anulação da questão ' + n + ' removida.';
+                    msg.style.display = 'block';
+                }
+            };
+        });
+    }
+
+    function listaAnulacoesOrdenada() {
+        var o = lerContagensAnulacao();
+        var pares = [];
+        Object.keys(o).forEach(function (k) {
+            var c = Number(o[k]);
+            if (c > 0) pares.push({ num: Number(k), count: c });
+        });
+        pares.sort(function (a, b) {
+            if (b.count !== a.count) return b.count - a.count;
+            return a.num - b.num;
+        });
+        return pares;
+    }
+
+    function ordenarParesAnulacao(pares) {
+        return pares.slice().sort(function (a, b) {
+            if (b.count !== a.count) return b.count - a.count;
+            return a.num - b.num;
+        });
+    }
+
+    function pintarLinhasTabelaAdminAnulacoes(tbody, pares) {
+        tbody.innerHTML = '';
+        if (!pares.length) {
+            tbody.innerHTML = '<tr><td colspan="3" class="ranking-vazio">Nenhuma anulação registada ainda.</td></tr>';
+            return;
+        }
+        pares.forEach(function (p, i) {
+            var tr = document.createElement('tr');
+            tr.innerHTML =
+                '<td class="n">' + (i + 1) + '</td>' +
+                '<td>Questão ' + p.num + '</td>' +
+                '<td class="cnt">' + p.count + '</td>';
+            tbody.appendChild(tr);
+        });
+    }
+
+    function atualizarSubtituloAdminAnulacoes(origem) {
+        var el = document.getElementById('admin-subtitulo-anulacoes');
+        if (!el) return;
+        if (origem === 'global') {
+            el.innerHTML = 'Questões mais vezes anuladas — <strong>total de todos os utilizadores</strong> (Firebase).';
+        } else if (origem === 'erro') {
+            el.innerHTML = 'Não foi possível ler o Firebase. A mostrar só dados <strong>deste navegador</strong>.';
+        } else {
+            el.innerHTML = 'Questões mais vezes anuladas — <strong>só este navegador</strong> (ative <code>FIREBASE_QUIZ.ativo</code> para totais globais).';
+        }
+    }
+
+    function preencherTabelaAdminAnulacoes() {
+        var tbody = document.getElementById('admin-tbody-anulacoes');
+        if (!tbody) return;
+        tbody.innerHTML = '<tr><td colspan="3">A carregar…</td></tr>';
+
+        var db = obterFirestoreQuiz();
+        if (db) {
+            atualizarSubtituloAdminAnulacoes('global');
+            var col = FIREBASE_QUIZ.colecaoAnulacoes || 'quiz_anulacoes';
+            db.collection(col).get().then(function (snap) {
+                var pares = [];
+                snap.forEach(function (doc) {
+                    var c = Number(doc.data().total) || 0;
+                    if (c > 0) pares.push({ num: Number(doc.id), count: c });
+                });
+                pintarLinhasTabelaAdminAnulacoes(tbody, ordenarParesAnulacao(pares));
+            }).catch(function (err) {
+                console.warn(err);
+                atualizarSubtituloAdminAnulacoes('erro');
+                pintarLinhasTabelaAdminAnulacoes(tbody, listaAnulacoesOrdenada());
+            });
+        } else {
+            atualizarSubtituloAdminAnulacoes('local');
+            pintarLinhasTabelaAdminAnulacoes(tbody, listaAnulacoesOrdenada());
+        }
+    }
+
+    function adminLogado() {
+        return sessionStorage.getItem(SESSION_ADMIN) === '1';
+    }
+
+    function definirAdminLogado(ok) {
+        if (ok) sessionStorage.setItem(SESSION_ADMIN, '1');
+        else sessionStorage.removeItem(SESSION_ADMIN);
+    }
+
+    function abrirModalAdmin() {
+        var m = document.getElementById('modal-admin');
+        if (!m) return;
+        m.classList.add('aberto');
+        document.getElementById('admin-login-erro').style.display = 'none';
+        if (adminLogado()) {
+            document.getElementById('admin-login').style.display = 'none';
+            document.getElementById('admin-painel').style.display = 'block';
+            preencherTabelaAdminAnulacoes();
+        } else {
+            document.getElementById('admin-login').style.display = 'block';
+            document.getElementById('admin-painel').style.display = 'none';
+            document.getElementById('admin-usuario').value = '';
+            document.getElementById('admin-senha').value = '';
+            document.getElementById('admin-usuario').focus();
+        }
+    }
+
+    function fecharModalAdmin() {
+        var m = document.getElementById('modal-admin');
+        if (m) m.classList.remove('aberto');
+    }
+
+    var banco = Array.isArray(window.BANCO_QUESTOES) ? window.BANCO_QUESTOES : [];
+    var blacklist = lerBlacklist();
+    var bancoDisponivel = banco.filter(function (q) {
+        return blacklist.indexOf(Number(q.numero_original)) < 0;
+    });
+    var lista = [];
+    if (bancoDisponivel.length > 0) {
+        lista = embaralhar(bancoDisponivel).slice(0, Math.min(PERGUNTAS_POR_SIMULADO, bancoDisponivel.length));
+    }
+
+    var indice = 0;
+    var acertos = 0;
+    var erros = 0;
+    var anuladasNaSessao = 0;
+    var numsAnuladosNaSessao = [];
+    var respondeuNesta = false;
+    var sessaoJaMostrouQuestao = false;
+
+    function lerRanking() {
+        try {
+            var s = localStorage.getItem(STORAGE_RANKING);
+            if (!s) return [];
+            var arr = JSON.parse(s);
+            return Array.isArray(arr) ? arr : [];
+        } catch (e) {
+            return [];
+        }
+    }
+
+    function gravarRanking(arr) {
+        localStorage.setItem(STORAGE_RANKING, JSON.stringify(arr));
+    }
+
+    function percentualEntrada(e) {
+        var p = e.percentual != null ? e.percentual : e.porcentaje;
+        return Number(p) || 0;
+    }
+
+    function ordenarRanking(arr) {
+        return arr.slice().sort(function (a, b) {
+            var pb = percentualEntrada(b);
+            var pa = percentualEntrada(a);
+            if (pb !== pa) return pb - pa;
+            if (b.acertos !== a.acertos) return b.acertos - a.acertos;
+            var db = new Date(b.data || b.fecha).getTime();
+            var da = new Date(a.data || a.fecha).getTime();
+            return db - da;
+        });
+    }
+
+    function formatarData(iso) {
+        try {
+            var d = new Date(iso);
+            if (isNaN(d.getTime())) return iso;
+            return d.toLocaleString('pt-BR', { day: '2-digit', month: '2-digit', year: 'numeric', hour: '2-digit', minute: '2-digit' });
+        } catch (err) {
+            return iso;
+        }
+    }
+
+    function preencherTabelaRanking() {
+        var tbody = document.getElementById('ranking-tbody');
+        if (!tbody) return;
+        var dados = ordenarRanking(lerRanking());
+        tbody.innerHTML = '';
+        if (dados.length === 0) {
+            var trVazio = document.createElement('tr');
+            trVazio.innerHTML = '<td colspan="5" class="ranking-vazio">Nenhum resultado guardado ainda.</td>';
+            tbody.appendChild(trVazio);
+            return;
+        }
+        dados.forEach(function (e, i) {
+            var tr = document.createElement('tr');
+            var pct = percentualEntrada(e);
+            tr.innerHTML =
+                '<td class="num">' + (i + 1) + '</td>' +
+                '<td>' + formatarData(e.data || e.fecha) + '</td>' +
+                '<td>' + escapeHtml(e.nome || e.nombre || '') + '</td>' +
+                '<td>' + e.acertos + ' / ' + e.total + '</td>' +
+                '<td class="pct">' + pct + '%</td>';
+            tbody.appendChild(tr);
+        });
+    }
+
+    function escapeHtml(str) {
+        var div = document.createElement('div');
+        div.textContent = str;
+        return div.innerHTML;
+    }
+
+    function mostrarErroCarregamento(msg) {
+        document.getElementById('quiz-content').innerHTML =
+            '<div class="aviso-dados"><strong>Não foi possível carregar as questões.</strong><p>' + msg + '</p>' +
+            '<p>No PowerShell, na pasta do projeto: <code>powershell -File converter-questoes.ps1</code></p></div>';
+    }
+
+    function mostrarSemQuestoesDisponiveis() {
+        document.getElementById('quiz-content').innerHTML =
+            '<div class="aviso-dados">' +
+            '<p><strong>Não há questões disponíveis</strong> para montar o simulado.</p>' +
+            '<p>Todas podem estar na sua lista de questões anuladas, ou o banco está vazio.</p>' +
+            '<p>Um administrador pode consultar ou repor dados em <button type="button" class="btn-admin" id="btn-admin-sem-quest">Área administrativa</button></p>' +
+            '<p style="margin-top:12px;"><button type="button" class="btn-secundario" onclick="location.reload()">Recarregar página</button></p>' +
+            '</div>';
+        var b = document.getElementById('btn-admin-sem-quest');
+        if (b) b.onclick = function () { abrirModalAdmin(); };
+    }
+
+    function respondidasNoSimulado() {
+        return acertos + erros;
+    }
+
+    function renderQuestao() {
+        if (!banco.length) {
+            mostrarErroCarregamento('Falta o arquivo <code>questoes-data.js</code> ou ele está vazio.');
+            return;
+        }
+        if (!lista.length && !sessaoJaMostrouQuestao) {
+            mostrarSemQuestoesDisponiveis();
+            return;
+        }
+        if (indice >= lista.length || lista.length === 0) {
+            var resp = respondidasNoSimulado();
+            var pct = resp > 0 ? Math.round((acertos / resp) * 1000) / 10 : 0;
+            var linhaAnuladas = anuladasNaSessao > 0
+                ? '<p>Questões anuladas neste simulado: <strong>' + anuladasNaSessao + '</strong>. <em>Anulação não soma nem desconta pontos</em> — ficam fora do total de respostas.</p>'
+                : '';
+            var notaPontuacao = '<p class="nota-pontuacao"><strong>Pontuação:</strong> só entram questões em que escolheu uma alternativa (acerto ou erro). ' +
+                'O percentual é <strong>acertos ÷ questões respondidas</strong> (' + acertos + ' ÷ ' + resp + ' neste simulado). Questões anuladas não entram na pontuação.</p>';
+            if (resp === 0) {
+                notaPontuacao = '<p class="nota-pontuacao"><strong>Pontuação:</strong> não houve respostas com alternativa escolhida; o percentual fica em 0%. ' +
+                    (anuladasNaSessao > 0 ? 'Só houve anulações, que não alteram acertos nem erros.' : '') + '</p>';
+            }
+            document.getElementById('quiz-content').innerHTML =
+                '<div class="resultado-final">' +
+                '<h2>Simulado concluído</h2>' +
+                '<p>Respostas com alternativa: <strong>' + resp + '</strong> — Acertou <strong>' + acertos + '</strong>, errou <strong>' + erros + '</strong>.</p>' +
+                linhaAnuladas +
+                '<p class="percentual">Percentual de acertos: ' + pct + '%</p>' +
+                notaPontuacao +
+                '<div class="ranking-form">' +
+                '<label for="nome-ranking">Seu nome (para o ranking)</label>' +
+                '<input type="text" id="nome-ranking" maxlength="60" placeholder="Ex.: Maria Silva" autocomplete="name">' +
+                '<div class="acoes-form">' +
+                '<button type="button" class="btn-salvar" id="salvar-ranking">Guardar no ranking</button>' +
+                '<button type="button" class="btn-secundario" id="reiniciar">Novo simulado</button>' +
+                '</div>' +
+                '<p class="msg-salvo" id="msg-salvo" style="display:none;"></p>' +
+                '</div>' +
+                '<div class="ranking-section">' +
+                '<h3>Ranking</h3>' +
+                '<table class="tabela-ranking" aria-label="Ranking de simulados">' +
+                '<thead><tr><th class="num">#</th><th>Data</th><th>Nome</th><th>Acertos</th><th class="pct">%</th></tr></thead>' +
+                '<tbody id="ranking-tbody"></tbody></table>' +
+                '<p style="margin-top:12px;"><button type="button" class="btn-secundario" id="limpar-ranking">Apagar todo o ranking</button></p>' +
+                '</div>' +
+                '<div class="secao-repor-anulacao" id="secao-repor-anulacao">' +
+                '<h3>Repor questões anuladas</h3>' +
+                '<p class="ajuda-anulacao">As questões listadas abaixo estão excluídas do sorteio neste navegador. Pode <strong>remover a anulação</strong> para cada uma — voltam a poder aparecer nos próximos simulados. A estatística administrativa (vezes anulada) diminui em 1 por cada remoção.</p>' +
+                '<div id="lista-remover-anulacao"></div>' +
+                '</div>' +
+                '</div>';
+
+            preencherTabelaRanking();
+            montarSecaoRemoverAnulacao();
+
+            document.getElementById('reiniciar').onclick = function () {
+                location.reload();
+            };
+
+            document.getElementById('salvar-ranking').onclick = function () {
+                var input = document.getElementById('nome-ranking');
+                var nome = (input && input.value) ? input.value.trim() : '';
+                if (!nome) {
+                    alert('Digite seu nome antes de guardar.');
+                    if (input) input.focus();
+                    return;
+                }
+                var entrada = {
+                    nome: nome,
+                    data: new Date().toISOString(),
+                    acertos: acertos,
+                    total: resp,
+                    percentual: pct
+                };
+                var todos = lerRanking();
+                todos.push(entrada);
+                gravarRanking(todos);
+                preencherTabelaRanking();
+                var msg = document.getElementById('msg-salvo');
+                if (msg) {
+                    msg.textContent = 'Resultado guardado no ranking.';
+                    msg.style.display = 'block';
+                }
+            };
+
+            document.getElementById('limpar-ranking').onclick = function () {
+                if (!confirm('Apagar todas as entradas do ranking? Esta ação não pode ser desfeita.')) return;
+                gravarRanking([]);
+                preencherTabelaRanking();
+                var msg = document.getElementById('msg-salvo');
+                if (msg) {
+                    msg.textContent = 'Ranking apagado.';
+                    msg.style.display = 'block';
+                }
+            };
+
+            return;
+        }
+
+        var dados = lista[indice];
+        sessaoJaMostrouQuestao = true;
+        respondeuNesta = false;
+        document.getElementById('progresso').textContent =
+            'Questão ' + (indice + 1) + ' de ' + lista.length + ' (original nº ' + dados.numero_original + ')';
+        document.getElementById('materia').textContent = dados.materia || '';
+        document.getElementById('pergunta').textContent = dados.enunciado || '';
+        document.getElementById('resultado').textContent = '';
+        var fonteEl = document.getElementById('fonte');
+        fonteEl.textContent = dados.fonte || '';
+        fonteEl.style.display = dados.fonte ? 'block' : 'none';
+
+        var divOpcoes = document.getElementById('opcoes');
+        divOpcoes.innerHTML = '';
+        var proxima = document.getElementById('proxima');
+        proxima.style.display = 'none';
+
+        var btnAnular = document.getElementById('btn-anular');
+        if (btnAnular) {
+            btnAnular.disabled = false;
+            btnAnular.onclick = function () {
+                if (respondeuNesta) return;
+                if (!confirm('Anular esta questão?\n\n• Não altera a pontuação: não soma acerto nem conta como erro.\n• Deixa de aparecer nos próximos simulados neste navegador.\n• Conta nas estatísticas administrativas (todos os utilizadores, se o Firebase estiver ativo; caso contrário, só neste navegador).')) return;
+                var num = Number(dados.numero_original);
+                adicionarQuestaoAnulada(num);
+                incrementarContagemAnulacao(num);
+                /* acertos e erros mantêm-se — anulação não pontua */
+                lista.splice(indice, 1);
+                anuladasNaSessao++;
+                numsAnuladosNaSessao.push(num);
+                if (indice >= lista.length) {
+                    indice = lista.length;
+                }
+                renderQuestao();
+            };
+        }
+
+        (dados.opcoes || []).forEach(function (texto, index) {
+            var btn = document.createElement('button');
+            btn.type = 'button';
+            btn.textContent = String.fromCharCode(65 + index) + ') ' + texto;
+            btn.onclick = function () { verificarResposta(index, dados.correta, btn); };
+            divOpcoes.appendChild(btn);
+        });
+    }
+
+    function verificarResposta(escolhida, correta, btn) {
+        if (respondeuNesta) return;
+        respondeuNesta = true;
+        var botoes = document.querySelectorAll('.opcoes button');
+        botoes.forEach(function (b) { b.disabled = true; });
+        var btnAnular = document.getElementById('btn-anular');
+        if (btnAnular) btnAnular.disabled = true;
+
+        if (escolhida === correta) {
+            btn.classList.add('correta');
+            document.getElementById('resultado').textContent = 'Resposta correta.';
+            acertos++;
+        } else {
+            btn.classList.add('errada');
+            botoes[correta].classList.add('correta');
+            document.getElementById('resultado').textContent = 'Resposta incorreta.';
+            erros++;
+        }
+        document.getElementById('proxima').style.display = 'block';
+    }
+
+    document.getElementById('proxima').onclick = function () {
+        indice++;
+        renderQuestao();
+    };
+
+    document.getElementById('btn-abrir-admin').onclick = function () {
+        abrirModalAdmin();
+    };
+
+    document.getElementById('admin-fechar-login').onclick = fecharModalAdmin;
+    document.getElementById('admin-fechar-painel').onclick = fecharModalAdmin;
+
+    document.getElementById('modal-admin').onclick = function (ev) {
+        if (ev.target.id === 'modal-admin') fecharModalAdmin();
+    };
+
+    document.getElementById('admin-entrar').onclick = function () {
+        var u = (document.getElementById('admin-usuario').value || '').trim();
+        var p = document.getElementById('admin-senha').value || '';
+        var err = document.getElementById('admin-login-erro');
+        if (u === CONFIG_ADMIN_USUARIO && p === CONFIG_ADMIN_SENHA) {
+            definirAdminLogado(true);
+            err.style.display = 'none';
+            document.getElementById('admin-login').style.display = 'none';
+            document.getElementById('admin-painel').style.display = 'block';
+            preencherTabelaAdminAnulacoes();
+        } else {
+            err.textContent = 'Utilizador ou senha incorretos.';
+            err.style.display = 'block';
+        }
+    };
+
+    document.getElementById('admin-sair').onclick = function () {
+        definirAdminLogado(false);
+        document.getElementById('admin-painel').style.display = 'none';
+        document.getElementById('admin-login').style.display = 'block';
+        document.getElementById('admin-senha').value = '';
+    };
+
+    document.getElementById('admin-atualizar-stats').onclick = function () {
+        preencherTabelaAdminAnulacoes();
+    };
+
+    document.getElementById('admin-zerar-stats').onclick = function () {
+        var msgExtra = firebaseQuizPronto()
+            ? '\n\nIsto NÃO altera os totais no Firebase (só a cópia local deste navegador).'
+            : '';
+        if (!confirm('Zerar a cópia local das contagens de anulações neste navegador?' + msgExtra)) return;
+        gravarContagensAnulacao({});
+        preencherTabelaAdminAnulacoes();
+    };
+
+    function ativarTelaCheia() {
+        if (window.self !== window.top) {
+            // Se estiver englobado no iFrame da Hotmart, foge para uma aba independente
+            window.open(window.location.href, '_blank');
+        } else {
+            // Se já estiver numa aba direta (ex: a nova aba que foi aberta), aciona o Tela Cheia nativo do navegador
+            var doc = window.document;
+            var docEl = doc.documentElement;
+            var requestFullScreen = docEl.requestFullscreen || docEl.mozRequestFullScreen || docEl.webkitRequestFullScreen || docEl.msRequestFullscreen;
+            var cancelFullScreen = doc.exitFullscreen || doc.mozCancelFullScreen || doc.webkitExitFullscreen || doc.msExitFullscreen;
+
+            if (!doc.fullscreenElement && !doc.mozFullScreenElement && !doc.webkitFullscreenElement && !doc.msFullscreenElement) {
+                if (requestFullScreen) {
+                    requestFullScreen.call(docEl).then(function() {
+                        document.getElementById('btn-abrir-nova-aba').innerHTML = '✖ Fechar Tela Cheia';
+                    }).catch(function(err) {
+                        alert("O seu navegador bloqueou o modo Tela Cheia nativo.");
+                    });
+                }
+            } else {
+                if (cancelFullScreen) {
+                    cancelFullScreen.call(doc);
+                    document.getElementById('btn-abrir-nova-aba').innerHTML = '📱 Tocar aqui para TELA CHEIA';
+                }
+            }
+        }
+    }
+
+    function verificarBotaoNovaAba() {
+        var btnNovaAba = document.getElementById('btn-abrir-nova-aba');
+        if (!btnNovaAba) return;
+        // O botão agora faz duas coisas diferentes, portanto, deixamo-lo sempre ativo para utilidade máxima!
+        btnNovaAba.style.display = 'block';
+    }
+
+    window.addEventListener('resize', verificarBotaoNovaAba);
+    verificarBotaoNovaAba();
+
+
+    renderQuestao();
+</script>
+
+</body>
+</html>

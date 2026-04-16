@@ -1,0 +1,1291 @@
+Pergunta 1
+A má organização do território e do espaço urbano prejudica os indivíduos em idade produtiva residentes nas periferias das grandes cidades e capazes de impulsionar o desenvolvimento econômico.
+A) Certo
+B) Errado
+Gabarito: A) Certo
+
+Pergunta 2
+O Brasil passa por um processo de transição demográfica que exige a implantação de políticas públicas voltadas às demandas da população de jovens e adultos, como forma de minimizar prejuízos econômicos para o país e problemas urbanos e sociais, como o aumento da violência.
+A) Certo
+B) Errado
+Gabarito: A) Certo
+
+Pergunta 3
+A ampliação da rede de domicílios com acesso a esgotamento sanitário em Alagoas contribui para a diminuição de riscos socioambientais decorrentes de contaminação do meio ambiente e para o aumento da qualidade de vida da população.
+A) Certo
+B) Errado
+Gabarito: A) Certo
+
+Pergunta 4
+O declínio das usinas de produção de álcool combustível existentes em Alagoas e na região metropolitana de Maceió revela que o setor sucroalcooleiro do estado foi superado por outras atividades econômicas.
+A) Certo
+B) Errado
+Gabarito: B) Errado
+
+Pergunta 5
+No Microsoft Excel 2013, embora o usuário possa fazer referências a células de outras planilhas pertencentes a um mesmo arquivo, ele está impedido de vincular uma célula contida em uma planilha de um arquivo a outra célula de uma planilha de outro arquivo, ainda que os dois arquivos estejam na mesma pasta.
+A) Certo
+B) Errado
+Gabarito: B) Errado
+
+Pergunta 6
+O Microsoft Excel 2013, além de permitir ao usuário salvar as planilhas localmente, isto é, no computador, admite também que as planilhas sejam armazenadas diretamente na nuvem da Microsoft, conhecida como SkyDrive (atual OneDrive).
+A) Certo
+B) Errado
+Gabarito: A) Certo
+
+Pergunta 7
+Ainda que o usuário exclua o histórico de downloads do Google Chrome, os arquivos contidos nesse histórico não são removidos do computador.
+A) Certo
+B) Errado
+Gabarito: A) Certo
+
+Pergunta 8
+Conhecido como o superusuário do sistema operacional Linux, o usuário root é capaz de realizar diversas tarefas de administração do sistema; entre elas, a de cadastrar outros usuários.
+A) Certo
+B) Errado
+Gabarito: A) Certo
+
+Pergunta 9
+No Linux, a expressão soldados-da-pm-de-alagoas.odt não seria válida para a identificação de um arquivo, pois, nesse sistema operacional, é vedada a criação de arquivos com nomes compostos por mais de dezesseis caracteres.
+A) Certo
+B) Errado
+Gabarito: B) Errado
+
+Pergunta 10
+A transposição do rio São Francisco é apontada como uma das soluções para amenizar os efeitos das constantes secas em determinadas regiões do Nordeste brasileiro.
+A) Certo
+B) Errado
+Gabarito: A) Certo
+
+Pergunta 11
+Não seria possível evitar a falta de água observada em diversas regiões do Brasil, a exemplo de São Paulo, em 2016, e do Distrito Federal, em 2017, pois esse problema decorre exclusivamente da seca prolongada, um fenômeno natural.
+A) Certo
+B) Errado
+
+
+Gabarito: B) Errado 
+
+Pergunta 12
+Ações de educação contribuem para a melhoria da saúde da população: instruções sobre alimentação, por exemplo, podem prevenir a obesidade e as doenças a ela associadas, como a diabetes.
+A) Certo
+B) Errado
+
+
+Gabarito: A) Certo 
+
+Pergunta 13
+A desnutrição é o principal problema de saúde associado aos hábitos alimentares no Brasil, país que apresenta crescentes taxas de mortalidade infantil decorrente da desnutrição.
+A) Certo
+B) Errado
+
+
+Gabarito: B) Errado  (Nota para você: A obesidade tem sido um problema crescente, substituindo a desnutrição como principal fator de alerta).
+
+Pergunta 14
+O Brasil é referência mundial no tratamento de portadores de HIV, assim como na prevenção das doenças sexualmente transmissíveis, tendo conseguido reduzir drasticamente tanto a transmissão da AIDS como a da sífilis, por exemplo.
+A) Certo
+B) Errado
+
+
+Gabarito: B) Errado  (O erro da questão está na sífilis, cujos casos voltaram a aumentar nos últimos anos).
+
+Pergunta 15
+A economia brasileira está em franca expansão, com recorde de aumento do índice de emprego e da renda dos trabalhadores, devido à demanda chinesa por produtos industrializados brasileiros.
+A) Certo
+B) Errado
+
+
+Gabarito: B) Errado 
+
+Pergunta 16
+Na última reunião dos BRICS, o Brasil anunciou sua intenção de se retirar do grupo, decisão motivada pela necessidade de privilegiar as relações entre o país e os vizinhos sul-americanos que compõem o MERCOSUL.
+A) Certo
+B) Errado
+
+
+Gabarito: B) Errado 
+
+Pergunta 17
+Embora possua uma enorme quantidade de recursos, o Google não permite a realização de pesquisa de imagens por meio da especificação de um formato de arquivo, impossibilitando, por exemplo, que se pesquisem exclusivamente arquivos com a extensão JPG.
+A) Certo
+B) Errado
+
+
+Gabarito: B) Errado 
+
+Pergunta 18
+No sistema operacional Windows 8, todo arquivo tem de possuir um nome, e, em uma pasta com arquivos produzidos nesse sistema, cada arquivo deve ter um nome exclusivo.
+A) Certo
+B) Errado
+
+
+Gabarito: A) Certo 
+
+Pergunta 19
+A exclusão de um arquivo eletrônico do computador é permanente, dada a inexistência de programas capazes de recuperar o conteúdo de arquivos apagados.
+A) Certo
+B) Errado
+
+
+Gabarito: B) Errado 
+
+Pergunta 20
+Por motivos de segurança, os programas antivírus não podem ser desabilitados nem mesmo em caráter temporário.
+A) Certo
+B) Errado
+
+
+Gabarito: B) Errado
+
+Pergunta 21
+De acordo com a Constituição Federal de 1988, é assegurado o direito de reunião pacífica, sem armas, em locais abertos ao público, sendo exigida para a sua realização a prévia autorização da autoridade policial competente.
+A) Certo
+B) Errado
+Gabarito: B) Errado (A Constituição exige apenas o prévio aviso, e não autorização).
+
+Pergunta 22
+A segurança pública, dever do Estado, direito e responsabilidade de todos, é exercida para a preservação da ordem pública e da incolumidade das pessoas e do patrimônio.
+A) Certo
+B) Errado
+Gabarito: A) Certo
+
+Pergunta 23
+No que diz respeito ao tempo do crime, o Código Penal brasileiro adota a Teoria da Atividade, considerando-se praticado o crime no momento da ação ou omissão, ainda que outro seja o momento do resultado.
+A) Certo
+B) Errado
+Gabarito: A) Certo
+
+Pergunta 24
+O policial militar que, em serviço e visando repelir injusta agressão atual contra a própria vida, atira e fere o agressor, age amparado pela excludente de ilicitude do estado de necessidade.
+A) Certo
+B) Errado
+Gabarito: B) Errado (O caso descrito configura legítima defesa, e não estado de necessidade).
+
+Pergunta 25
+A presunção de legitimidade e veracidade dos atos administrativos é absoluta, o que impede o cidadão de produzir provas em contrário contra uma multa aplicada por um agente de trânsito.
+A) Certo
+B) Errado
+Gabarito: B) Errado (A presunção é relativa/juris tantum, admitindo prova em contrário).
+
+Pergunta 26
+O poder de polícia é a faculdade de que dispõe a administração pública para condicionar e restringir o uso e gozo de bens, atividades e direitos individuais, em benefício da coletividade ou do próprio Estado.
+A) Certo
+B) Errado
+Gabarito: A) Certo
+
+Pergunta 27
+O inquérito policial é um procedimento administrativo inquisitório e preparatório, sendo considerado peça indispensável para que o Ministério Público possa oferecer a denúncia.
+A) Certo
+B) Errado
+Gabarito: B) Errado (O inquérito é dispensável se o Ministério Público já possuir elementos suficientes para a denúncia).
+
+Pergunta 28
+Em relação à prisão em flagrante, o Código de Processo Penal estabelece que qualquer do povo poderá e as autoridades policiais e seus agentes deverão prender quem quer que seja encontrado em flagrante delito.
+A) Certo
+B) Errado
+Gabarito: A) Certo
+
+Pergunta 29
+A Declaração Universal dos Direitos Humanos (DUDH) prevê que ninguém será submetido a tortura, nem a tratamento ou castigo cruel, desumano ou degradante, admitindo-se a tortura apenas em casos excepcionais de terrorismo.
+A) Certo
+B) Errado
+Gabarito: B) Errado (A proibição da tortura na DUDH é absoluta, não admitindo nenhuma exceção).
+
+Pergunta 30
+A hierarquia e a disciplina são a base institucional da Polícia Militar. A autoridade e a responsabilidade crescem com o grau hierárquico.
+A) Certo
+B) Errado
+Gabarito: A) Certo
+
+Com certeza! Vamos continuar construindo o seu banco de questões.
+
+Nesta quarta remessa, focaremos ainda mais em Direito Constitucional, Direito Penal Militar e Legislação Específica, que são os temas mais cruciais para o concurso da PM-AL. O formato continua no padrão "bate e volta" da banca Cebraspe, ideal para o engajamento no seu aplicativo.
+
+Aqui estão as questões 31 a 40:
+
+Pergunta 31
+A respeito dos direitos e garantias fundamentais previstos na Constituição Federal de 1988, a casa é asilo inviolável do indivíduo, ninguém nela podendo penetrar sem consentimento do morador, salvo em caso de flagrante delito ou desastre, ou para prestar socorro, ou, durante o dia, por determinação judicial.
+A) Certo
+B) Errado
+Gabarito: A) Certo
+
+Pergunta 32
+O racismo é crime inafiançável e imprescritível, sujeito à pena de detenção, nos termos da lei.
+A) Certo
+B) Errado
+Gabarito: B) Errado (A Constituição Federal estabelece que o racismo é sujeito à pena de reclusão, e não detenção).
+
+Pergunta 33
+No que se refere à segurança pública, as polícias militares e corpos de bombeiros militares, forças auxiliares e reserva do Exército, subordinam-se, juntamente com as polícias civis, aos Governadores dos Estados, do Distrito Federal e dos Territórios.
+A) Certo
+B) Errado
+Gabarito: A) Certo
+
+Pergunta 34
+Os crimes militares praticados em tempo de paz estão taxativamente descritos no Código Penal Militar, não admitindo a legislação que crimes previstos na legislação penal comum sejam julgados pela Justiça Militar sob nenhuma hipótese.
+A) Certo
+B) Errado
+Gabarito: B) Errado (Com a Lei nº 13.491/2017, houve uma ampliação da competência da Justiça Militar, permitindo que crimes previstos na legislação penal comum sejam considerados crimes militares em determinadas circunstâncias).
+
+Pergunta 35
+O policial militar que, no exercício da função, exige, para si ou para outrem, vantagem indevida, comete o crime militar de concussão.
+A) Certo
+B) Errado
+Gabarito: A) Certo
+
+Pergunta 36
+A obediência hierárquica exclui a culpabilidade do subordinado que comete crime militar ao cumprir ordem de superior, mesmo quando a ordem for manifestamente criminosa.
+A) Certo
+B) Errado
+Gabarito: B) Errado (Se a ordem é manifestamente criminosa, o subordinado tem o dever de não a cumprir. Caso cumpra, responderá pelo crime juntamente com o superior).
+
+Pergunta 37
+Considere a seguinte situação hipotética: Um soldado da PM, durante patrulhamento ostensivo, recebe de um condutor determinada quantia em dinheiro, oferecida voluntariamente pelo civil para não ser multado, e aceita o valor. Nessa situação, o soldado comete o crime militar de corrupção passiva.
+A) Certo
+B) Errado
+Gabarito: A) Certo
+
+Pergunta 38
+O habeas corpus não é cabível para trancamento de inquérito policial militar, sendo admitido apenas após o oferecimento da denúncia.
+A) Certo
+B) Errado
+Gabarito: B) Errado (É perfeitamente cabível habeas corpus para trancar inquérito policial militar quando houver flagrante constrangimento ilegal, como atipicidade da conduta).
+
+Pergunta 39
+De acordo com o entendimento sobre os estatutos militares estaduais, a função policial militar é incompatível com qualquer outra atividade pública ou privada, salvo as exceções previstas em lei, como o exercício de um cargo de professor, desde que haja compatibilidade de horários.
+A) Certo
+B) Errado
+Gabarito: A) Certo
+
+Pergunta 40
+A estabilidade é direito do policial militar praça com dez ou mais anos de tempo de efetivo serviço, o que impede a sua exclusão da corporação mesmo após condenação criminal transitada em julgado por crimes graves.
+A) Certo
+B) Errado
+Gabarito: B) Errado (A estabilidade não é absoluta. O policial militar, mesmo estável, pode ser excluído a bem da disciplina ou por decisão judicial transitada em julgado que determine a perda da função pública).
+
+
+Pergunta 41
+A falta de defesa técnica por advogado no processo administrativo disciplinar não ofende a Constituição Federal.
+A) Certo
+B) Errado
+Gabarito: A) Certo (Conforme a Súmula Vinculante nº 5 do STF).
+
+Pergunta 42
+A responsabilidade civil do Estado pelos danos que seus agentes, nessa qualidade, causarem a terceiros é objetiva, exigindo-se, para a sua configuração, a comprovação de dolo ou culpa do agente público.
+A) Certo
+B) Errado
+Gabarito: B) Errado (A responsabilidade civil do Estado é objetiva e independe da comprovação de dolo ou culpa do agente. O dolo ou culpa só é analisado na ação de regresso contra o agente).
+
+Pergunta 43
+A lei penal não retroagirá, salvo para beneficiar o réu. Desse modo, se uma nova lei deixar de considerar determinado fato como crime, a condenação anterior por esse fato será anulada, cessando a execução e os efeitos penais da condenação.
+A) Certo
+B) Errado
+Gabarito: A) Certo (Trata-se do princípio da abolitio criminis previsto no Código Penal).
+
+Pergunta 44
+O princípio da insignificância, que afasta a tipicidade material do fato, é aplicável aos crimes cometidos com violência ou grave ameaça à pessoa, desde que o prejuízo financeiro seja de pequeno valor.
+A) Certo
+B) Errado
+Gabarito: B) Errado (A jurisprudência não admite a aplicação do princípio da insignificância em crimes cometidos com violência ou grave ameaça, como o roubo, independentemente do valor do bem).
+
+Pergunta 45
+Considere a seguinte situação: um funcionário público apropria-se de dinheiro público de que tem a posse em razão do cargo. Nesse caso, ele comete o crime de concussão.
+A) Certo
+B) Errado
+Gabarito: B) Errado (A apropriação de dinheiro público de que tem a posse em razão do cargo configura o crime de peculato, e não concussão).
+
+Pergunta 46
+O inquérito policial é um procedimento sigiloso, mas o advogado do investigado tem o direito de acessar amplamente os elementos de prova que, já documentados no procedimento investigatório, digam respeito ao exercício do direito de defesa.
+A) Certo
+B) Errado
+Gabarito: A) Certo (Conforme a Súmula Vinculante nº 14 do STF).
+
+Pergunta 47
+A ação penal pública incondicionada é a regra no sistema processual penal brasileiro, cabendo ao Ministério Público promovê-la, independentemente de manifestação de vontade da vítima.
+A) Certo
+B) Errado
+Gabarito: A) Certo
+
+Pergunta 48
+A busca e apreensão domiciliar pode ser realizada a qualquer hora do dia ou da noite, desde que autorizada por mandado judicial.
+A) Certo
+B) Errado
+Gabarito: B) Errado (O cumprimento de mandado judicial de busca e apreensão domiciliar só pode ocorrer durante o dia. À noite, a entrada na casa só é permitida com o consentimento do morador ou em casos de flagrante delito, desastre ou para prestar socorro).
+
+Pergunta 49
+O servidor público que retarda ou deixa de praticar, indevidamente, ato de ofício, ou o pratica contra disposição expressa de lei, para satisfazer interesse ou sentimento pessoal, comete o crime de prevaricação.
+A) Certo
+B) Errado
+Gabarito: A) Certo
+
+Pergunta 50
+No direito administrativo, a revogação de um ato administrativo ocorre por motivos de conveniência e oportunidade e opera efeitos retroativos (ex tunc), desfazendo as situações jurídicas já consolidadas.
+A) Certo
+B) Errado
+Gabarito: B) Errado (A revogação de um ato administrativo legítimo, por conveniência e oportunidade, opera efeitos prospectivos (ex nunc), não retroagindo para desfazer os efeitos já produzidos no passado).
+
+Perfeito! Formatação ajustada. Removi as explicações em parênteses e adicionei a fonte exata (Banca, Órgão, Cargo e Ano) ao final do enunciado de cada questão.
+
+Aqui está o bloco das questões 51 a 60 com o novo padrão, 100% extraídas do PDF da SERIS que você enviou:
+
+Pergunta 51
+O Windows 10 Enterprise gera uma ID de anúncio exclusiva para cada usuário em um dispositivo e, com base nessa ID e nas atividades dos usuários, é possível configurar o Windows para permitir que aplicativos forneçam anúncios mais relevantes. (Fonte: Cebraspe - SERIS/AL - Agente Penitenciário - 2021)
+A) Certo
+B) Errado
+Gabarito: A) Certo
+
+Pergunta 52
+No Word 2016, é possível inserir fórmulas que permitam, similarmente ao Excel 2016, somar números que aparecem em linhas de uma tabela, usando-se, por exemplo, a seguinte fórmula: =SOMA(ESQUERDA). (Fonte: Cebraspe - SERIS/AL - Agente Penitenciário - 2021)
+A) Certo
+B) Errado
+Gabarito: A) Certo
+
+Pergunta 53
+No Windows 10, o usuário pode configurar backups de suas pastas, suas imagens e seus documentos, por exemplo, e armazená-los utilizando a cloud storage por meio do OneDrive, o que lhe possibilita recuperar esses dados em outros dispositivos, caso necessário. (Fonte: Cebraspe - SERIS/AL - Agente Penitenciário - 2021)
+A) Certo
+B) Errado
+Gabarito: A) Certo
+
+Pergunta 54
+Um usuário que tenha instalado em seu computador um antivírus e um antispyware pode substituí-los por um firewall pessoal sem prejuízo à sua segurança. (Fonte: Cebraspe - SERIS/AL - Agente Penitenciário - 2021)
+A) Certo
+B) Errado
+Gabarito: B) Errado
+
+Pergunta 55
+Cabe ao Congresso Nacional, e não ao Tribunal de Contas da União, julgar as contas prestadas anualmente pelo presidente da República. (Fonte: Cebraspe - SERIS/AL - Agente Penitenciário - 2021)
+A) Certo
+B) Errado
+Gabarito: A) Certo
+
+Pergunta 56
+O presidente da República pode extinguir, por decreto, cargos públicos vagos, ainda que tais cargos tenham sido criados por lei. (Fonte: Cebraspe - SERIS/AL - Agente Penitenciário - 2021)
+A) Certo
+B) Errado
+Gabarito: A) Certo
+
+Pergunta 57
+Considere que um cidadão, maior de setenta anos de idade, tenha sido vítima de crime de estelionato. Nessa situação, o delito, de regra, é de ação pública incondicionada, podendo a autoridade policial proceder à instauração do inquérito de ofício. (Fonte: Cebraspe - SERIS/AL - Agente Penitenciário - 2021)
+A) Certo
+B) Errado
+Gabarito: A) Certo
+
+Pergunta 58
+O acordo de leniência guarda semelhança com o instituto da delação premiada, porquanto ambos exigem a assunção de culpa pela prática dos ilícitos investigados. (Fonte: Cebraspe - SERIS/AL - Agente Penitenciário - 2021)
+A) Certo
+B) Errado
+Gabarito: B) Errado
+
+Pergunta 59
+Considere que, em uma fiscalização ao acaso, a Polícia Rodoviária Federal (PRF) tenha apreendido um veículo no qual era transportada grande quantidade de cocaína de um estado para outro. Nessa situação, a competência para julgar o crime de tráfico interestadual de drogas é da Justiça Federal. (Fonte: Cebraspe - SERIS/AL - Agente Penitenciário - 2021)
+A) Certo
+B) Errado
+Gabarito: B) Errado
+
+Pergunta 60
+A crise na segurança pública está diretamente ligada a falhas no sistema carcerário brasileiro: apesar da alta quantidade de apreensões todos os dias, a criminalidade no país não tem diminuído efetivamente. (Fonte: Cebraspe - SERIS/AL - Agente Penitenciário - 2021)
+A) Certo
+B) Errado
+Gabarito: A) Certo
+
+Pergunta 61
+As polícias penais, vinculadas ao órgão administrador do sistema penal da unidade federativa a que pertencem, têm a atribuição precípua de segurança dos estabelecimentos penais. (Fonte: Cebraspe - SERIS/AL - Agente Penitenciário - 2021)
+A) Certo
+B) Errado
+Gabarito: A) Certo
+
+Pergunta 62
+A captação ambiental de sinais eletromagnéticos, ópticos ou acústicos poderá ser autorizada de ofício pelo juiz, independentemente de requerimento do Ministério Público ou de representação da autoridade policial. (Fonte: Cebraspe - SERIS/AL - Agente Penitenciário - 2021)
+A) Certo
+B) Errado
+Gabarito: B) Errado
+
+Pergunta 63
+No inquérito policial, a suspeição da autoridade policial pode ser declarada por ela própria, contudo, não se admite a oposição de suspeição em desfavor da autoridade policial pelas partes. (Fonte: Cebraspe - SERIS/AL - Agente Penitenciário - 2021)
+A) Certo
+B) Errado
+Gabarito: A) Certo
+
+Pergunta 64
+De acordo com o Código de Processo Penal, o inquérito policial, nos crimes em que a ação pública depender de representação, não poderá sem ela ser iniciado. (Fonte: Cebraspe - SERIS/AL - Agente Penitenciário - 2021)
+A) Certo
+B) Errado
+Gabarito: A) Certo
+
+Pergunta 65
+Configura crime de tortura constranger alguém com emprego de violência ou grave ameaça, causando-lhe sofrimento físico ou mental, em razão de discriminação racial ou religiosa. (Fonte: Cebraspe - SERIS/AL - Agente Penitenciário - 2021)
+A) Certo
+B) Errado
+Gabarito: A) Certo
+
+Pergunta 66
+O mandado de segurança coletivo pode ser impetrado por partido político com representação no Congresso Nacional, para a defesa de seus interesses ou de seus filiados. (Fonte: Cebraspe - SERIS/AL - Agente Penitenciário - 2021)
+A) Certo
+B) Errado
+Gabarito: A) Certo
+
+Pergunta 67
+A interceptação de comunicações telefônicas, de informática ou telemática poderá ser determinada pelo juiz, de ofício, durante a fase de investigação criminal. (Fonte: Cebraspe - SERIS/AL - Agente Penitenciário - 2021)
+A) Certo
+B) Errado
+Gabarito: B) Errado
+
+Pergunta 68
+Apenas a união estável entre o homem e a mulher é reconhecida como entidade familiar pela Constituição Federal, devendo a lei facilitar sua conversão em casamento. (Fonte: Cebraspe - SERIS/AL - Agente Penitenciário - 2021)
+A) Certo
+B) Errado
+Gabarito: B) Errado
+
+Pergunta 69
+A lei penal não retroagirá, salvo para beneficiar o réu. Desse modo, se uma nova lei penal for mais severa que a anterior (lex gravior), ela não se aplicará aos fatos cometidos antes de sua vigência. (Fonte: Cebraspe - SERIS/AL - Agente Penitenciário - 2021)
+A) Certo
+B) Errado
+Gabarito: A) Certo
+
+Pergunta 70
+A responsabilidade civil das pessoas jurídicas de direito privado prestadoras de serviço público é objetiva em relação aos terceiros usuários e não usuários do serviço. (Fonte: Cebraspe - SERIS/AL - Agente Penitenciário - 2021)
+A) Certo
+B) Errado
+Gabarito: A) Certo
+
+Pergunta 71
+Com a globalização, o mecanismo de mercado tornou-se capaz de identificar custos e benefícios da produção industrial e encontrar respostas aos desafios ligados à degradação ecológica. (Fonte: Cebraspe - SERIS/AL - Agente Penitenciário - 2021)
+A) Certo
+B) Errado
+Gabarito: B) Errado
+
+Pergunta 72
+A fragmentação internacional da produção industrial, em escala global, é uma forma atual e radical de divisão internacional do trabalho. (Fonte: Cebraspe - SERIS/AL - Agente Penitenciário - 2021)
+A) Certo
+B) Errado
+Gabarito: A) Certo
+
+Pergunta 73
+A respeito dos princípios fundamentais da Constituição Federal de 1988, a prevalência dos direitos humanos é um dos princípios que regem as relações internacionais da República Federativa do Brasil. (Fonte: Cebraspe - PRF - Policial Rodoviário Federal - 2021)
+A) Certo
+B) Errado
+Gabarito: A) Certo
+
+Pergunta 74
+A prática do racismo constitui crime inafiançável e imprescritível, sujeito à pena de reclusão, nos termos da lei. (Fonte: Cebraspe - PRF - Policial Rodoviário Federal - 2021)
+A) Certo
+B) Errado
+Gabarito: A) Certo
+
+Pergunta 75
+São gratuitas as ações de habeas corpus e habeas data, e, na forma da lei, os atos necessários ao exercício da cidadania. (Fonte: Cebraspe - PRF - Policial Rodoviário Federal - 2021)
+A) Certo
+B) Errado
+Gabarito: A) Certo
+
+Pergunta 76
+No Brasil, é vedada a extradição de estrangeiro por crime político ou de opinião. (Fonte: Cebraspe - PRF - Policial Rodoviário Federal - 2021)
+A) Certo
+B) Errado
+Gabarito: A) Certo
+
+Pergunta 77
+O peculato é um crime próprio, exigindo-se, para a sua configuração, que o agente seja funcionário público, razão pela qual é impossível a participação de um particular (pessoa que não exerce cargo público) nesse delito. (Fonte: Cebraspe - PRF - Policial Rodoviário Federal - 2021)
+A) Certo
+B) Errado
+Gabarito: B) Errado
+
+Pergunta 78
+O estado de necessidade e a legítima defesa são causas excludentes da ilicitude; portanto, não há crime quando o agente pratica o fato amparado por uma dessas excludentes. (Fonte: Cebraspe - PRF - Policial Rodoviário Federal - 2021)
+A) Certo
+B) Errado
+Gabarito: A) Certo
+
+Pergunta 79
+A busca pessoal independerá de mandado no caso de prisão em flagrante ou quando houver fundada suspeita de que a pessoa esteja na posse de arma proibida ou de objetos ou papéis que constituam corpo de delito. (Fonte: Cebraspe - PRF - Policial Rodoviário Federal - 2021)
+A) Certo
+B) Errado
+Gabarito: A) Certo
+
+Pergunta 80
+A prisão preventiva poderá ser decretada pelo juiz, a requerimento do Ministério Público, do querelante ou do assistente, ou por representação da autoridade policial. (Fonte: Cebraspe - PRF - Policial Rodoviário Federal - 2021)
+A) Certo
+B) Errado
+Gabarito: A) Certo
+
+Pergunta 81
+O poder hierárquico permite que o superior anule ou revogue os atos praticados pelo subordinado; a revogação ocorrerá quando o ato for ilegal, e a anulação, quando for inoportuno ou inconveniente. (Fonte: Cebraspe - PRF - Policial Rodoviário Federal - 2021)
+A) Certo
+B) Errado
+Gabarito: B) Errado
+
+Pergunta 82
+A responsabilidade civil do Estado pelos danos que seus agentes, nessa qualidade, causarem a terceiros é de natureza objetiva, fundada na teoria do risco administrativo. (Fonte: Cebraspe - PRF - Policial Rodoviário Federal - 2021)
+A) Certo
+B) Errado
+Gabarito: A) Certo
+
+Pergunta 83
+A Internet e a intranet utilizam os mesmos protocolos de comunicação, sendo a principal diferença entre elas o fato de a intranet ser uma rede de acesso restrito a um grupo de usuários autorizados. (Fonte: Cebraspe - PRF - Policial Rodoviário Federal - 2021)
+A) Certo
+B) Errado
+Gabarito: A) Certo
+
+Pergunta 84
+O ransomware é um tipo de código malicioso que torna inacessíveis os dados armazenados em um equipamento, geralmente usando criptografia, e que exige o pagamento de resgate (ransom) para restabelecer o acesso ao usuário. (Fonte: Cebraspe - PRF - Policial Rodoviário Federal - 2021)
+A) Certo
+B) Errado
+Gabarito: A) Certo
+
+Pergunta 85
+Na computação em nuvem (cloud computing), o modelo de serviço conhecido como PaaS (Platform as a Service - Plataforma como Serviço) consiste na oferta de um ambiente de desenvolvimento e de execução de aplicativos pelo provedor de serviços. (Fonte: Cebraspe - PRF - Policial Rodoviário Federal - 2021)
+A) Certo
+B) Errado
+Gabarito: A) Certo
+
+Pergunta 86
+O firewall é um dispositivo de segurança que monitora o tráfego de rede de entrada e saída, contudo, ele não possui capacidade para bloquear o acesso a determinados sites da Internet com base no endereço IP. (Fonte: Cebraspe - PRF - Policial Rodoviário Federal - 2021)
+A) Certo
+B) Errado
+Gabarito: B) Errado
+
+Pergunta 87
+A avocação temporária de competência atribuída a órgão hierarquicamente inferior é admitida no direito administrativo brasileiro, desde que seja uma medida de caráter excepcional e por motivos relevantes devidamente justificados. (Fonte: Cebraspe - PRF - Policial Rodoviário Federal - 2021)
+A) Certo
+B) Errado
+Gabarito: A) Certo
+
+Pergunta 88
+A revogação de um ato administrativo fundamenta-se em razões de conveniência e oportunidade, operando, de regra, efeitos retroativos (ex tunc) para desconstituir as situações jurídicas já formadas. (Fonte: Cebraspe - PRF - Policial Rodoviário Federal - 2021)
+A) Certo
+B) Errado
+Gabarito: B) Errado
+
+Pergunta 89
+Considere a seguinte situação: um funcionário público exige, para si, em razão de sua função, vantagem indevida de um cidadão. Nesse caso, a conduta do funcionário público configura o crime de concussão. (Fonte: Cebraspe - PRF - Policial Rodoviário Federal - 2021)
+A) Certo
+B) Errado
+Gabarito: A) Certo
+
+Pergunta 90
+O crime de corrupção passiva é considerado um crime formal, consumando-se no momento em que o funcionário público solicita ou recebe a vantagem indevida, ou aceita promessa de tal vantagem, sendo o efetivo recebimento da vantagem um mero exaurimento do delito. (Fonte: Cebraspe - PRF - Policial Rodoviário Federal - 2021)
+A) Certo
+B) Errado
+Gabarito: A) Certo
+
+Pergunta 91
+O inquérito policial, por ser uma peça de informação de natureza inquisitiva, é dispensável para a propositura da ação penal, caso o titular da ação penal já disponha de elementos suficientes para o seu ajuizamento. (Fonte: Cebraspe - PRF - Policial Rodoviário Federal - 2021)
+A) Certo
+B) Errado
+Gabarito: A) Certo
+
+Pergunta 92
+Em razão do princípio da ampla defesa e do contraditório, é obrigatória a presença de advogado constituído ou de defensor público durante o interrogatório do indiciado na fase do inquérito policial, sob pena de nulidade absoluta. (Fonte: Cebraspe - PRF - Policial Rodoviário Federal - 2021)
+A) Certo
+B) Errado
+Gabarito: B) Errado
+
+Pergunta 93
+A manifestação pública em defesa da abolição de crime, por ser considerada incitação à prática de fato criminoso, não está protegida pela liberdade de reunião. (Fonte: Cebraspe - PRF - Policial Rodoviário Federal - 2021)
+A) Certo
+B) Errado
+Gabarito: B) Errado
+
+Pergunta 94
+O ajuizamento da ação judicial para conter eventuais abusos praticados pela administração pública caracteriza a aplicação do princípio da sindicabilidade. (Fonte: Cebraspe - PRF - Policial Rodoviário Federal - 2021)
+A) Certo
+B) Errado
+Gabarito: A) Certo
+
+Pergunta 95
+Durante a vigência do estado de sítio, as imunidades parlamentares poderão ser suspensas pelo voto de dois terços dos membros da respectiva casa legislativa. (Fonte: Cebraspe - PRF - Policial Rodoviário Federal - 2021)
+A) Certo
+B) Errado
+Gabarito: B) Errado
+
+Pergunta 96
+A remarcação de novo número no chassi e a falsificação do certificado de registro do veículo caracterizam crime único de falsificação de documento público. (Fonte: Cebraspe - PRF - Policial Rodoviário Federal - 2021)
+A) Certo
+B) Errado
+Gabarito: B) Errado
+
+Pergunta 97
+A remarcação do chassi com o mesmo número original do veículo caracteriza crime contra a fé pública e infração administrativa de trânsito. (Fonte: Cebraspe - PRF - Policial Rodoviário Federal - 2021)
+A) Certo
+B) Errado
+Gabarito: B) Errado
+
+Pergunta 98
+Mesmo em caso de apresentação do documento de identificação civil, é possível a identificação criminal em caso de constar de registros policiais o uso de outros nomes ou diferentes qualificações. (Fonte: Cebraspe - PRF - Policial Rodoviário Federal - 2021)
+A) Certo
+B) Errado
+Gabarito: A) Certo
+
+Pergunta 99
+Conduzir arma de fogo, no exercício de atividade comercial, sem autorização, configura comércio ilegal de arma de fogo. (Fonte: Cebraspe - PRF - Policial Rodoviário Federal - 2021)
+A) Certo
+B) Errado
+Gabarito: A) Certo
+
+Pergunta 100
+Praticam o crime de tortura policiais rodoviários federais que, dentro de um posto policial, submetem o autor de crime a sofrimento físico, independentemente de sua intensidade. (Fonte: Cebraspe - PRF - Policial Rodoviário Federal - 2021)
+A) Certo
+B) Errado
+Gabarito: B) Errado
+
+Pergunta 101
+A revelação de segredo do qual o servidor se apropriou em razão do cargo enseja a penalidade de demissão, o que implica o ressarcimento ao erário por parte do servidor. (Fonte: Cebraspe - PRF - Policial Rodoviário Federal - 2021)
+A) Certo
+B) Errado
+Gabarito: B) Errado
+
+Pergunta 102
+O diretor-geral da Polícia Rodoviária Federal, desde que satisfeitos os requisitos legais, poderá realizar a contratação direta de empresa na qual um primo seja sócio. (Fonte: Cebraspe - PRF - Policial Rodoviário Federal - 2021)
+A) Certo
+B) Errado
+Gabarito: A) Certo
+
+Pergunta 103
+O princípio da legalidade é parâmetro fixador do conteúdo das normas penais incriminadoras, ou seja, os tipos penais devem ser precisos e determinados, de modo a não gerar dúvidas na população acerca da conduta criminosa. (Fonte: Cebraspe - PF - Agente de Polícia Federal - 2021)
+A) Certo
+B) Errado
+Gabarito: A) Certo
+
+Pergunta 104
+Aplica-se a lei penal mais grave ao crime continuado ou ao crime permanente, se a sua vigência é anterior à cessação da continuidade ou da permanência. (Fonte: Cebraspe - PF - Agente de Polícia Federal - 2021)
+A) Certo
+B) Errado
+Gabarito: A) Certo
+
+Pergunta 105
+A consunção é o princípio segundo o qual um fato mais amplo e mais grave consome outros fatos menos amplos e menos graves, que funcionam como fase normal de preparação ou de execução, ou como mero exaurimento. (Fonte: Cebraspe - PF - Agente de Polícia Federal - 2021)
+A) Certo
+B) Errado
+Gabarito: A) Certo
+
+Pergunta 106
+O perdão judicial, causa extintiva de punibilidade, é aplicável a todos os crimes culposos, quando as consequências da infração atingirem o próprio agente de forma tão grave que a sanção penal se torne desnecessária. (Fonte: Cebraspe - PF - Agente de Polícia Federal - 2021)
+A) Certo
+B) Errado
+Gabarito: B) Errado
+
+Pergunta 107
+Sendo o inquérito policial a base para a denúncia, o Ministério Público não poderá alterar a classificação do crime feita pela autoridade policial. (Fonte: Cebraspe - PF - Agente de Polícia Federal - 2021)
+A) Certo
+B) Errado
+Gabarito: B) Errado
+
+Pergunta 108
+A prisão temporária poderá ser decretada em qualquer crime, desde que haja fundadas razões de autoria ou participação do indiciado e seja imprescindível para as investigações do inquérito policial. (Fonte: Cebraspe - PC/DF - Agente de Polícia - 2021)
+A) Certo
+B) Errado
+Gabarito: B) Errado
+
+Pergunta 109
+O direito de petição aos poderes públicos, em defesa de direitos ou contra ilegalidade ou abuso de poder, é assegurado a todos, independentemente do pagamento de taxas. (Fonte: Cebraspe - PC/DF - Agente de Polícia - 2021)
+A) Certo
+B) Errado
+Gabarito: A) Certo
+
+Pergunta 110
+O crime de peculato-desvio consuma-se no momento em que o funcionário público dá ao dinheiro, valor ou bem destinação diversa daquela que lhe foi determinada, sendo irrelevante a obtenção de vantagem material em proveito próprio. (Fonte: Cebraspe - PC/DF - Escrivão de Polícia - 2021)
+A) Certo
+B) Errado
+Gabarito: A) Certo
+
+Pergunta 111
+No crime de roubo, a causa de aumento de pena pelo emprego de arma de fogo é aplicável ainda que seja comprovado, por perícia, que a arma apreendida era de brinquedo (simulacro). (Fonte: Cebraspe - PC/DF - Escrivão de Polícia - 2021)
+A) Certo
+B) Errado
+Gabarito: B) Errado
+
+Pergunta 112
+A inviolabilidade do domicílio é garantia constitucional que não admite exceções no período noturno, salvo por determinação judicial expressa. (Fonte: Cebraspe - PC/DF - Agente de Polícia - 2021)
+A) Certo
+B) Errado
+Gabarito: B) Errado
+
+Pergunta 113
+No que se refere aos crimes contra a pessoa, o crime de homicídio é qualificado se cometido por motivo fútil, com emprego de veneno, fogo, explosivo ou outro meio insidioso ou cruel. (Fonte: Cebraspe - PC/AL - Agente de Polícia - 2021)
+A) Certo
+B) Errado
+Gabarito: A) Certo
+
+Pergunta 114
+A autoridade policial não poderá mandar arquivar autos de inquérito policial. (Fonte: Cebraspe - PC/AL - Agente de Polícia - 2021)
+A) Certo
+B) Errado
+Gabarito: A) Certo
+
+Pergunta 115
+Configura peculato a conduta do funcionário público que, embora não tendo a posse do dinheiro, valor ou bem, o subtrai, ou concorre para que seja subtraído, em proveito próprio ou alheio, valendo-se de facilidade que lhe proporciona a qualidade de funcionário. (Fonte: Cebraspe - PF - Agente de Polícia Federal - 2021)
+A) Certo
+B) Errado
+Gabarito: A) Certo
+
+Pergunta 116
+A liberdade de locomoção no território nacional em tempo de paz é absoluta, podendo qualquer pessoa, nos termos da lei, nele entrar, permanecer ou dele sair com seus bens. (Fonte: Cebraspe - PC/DF - Escrivão de Polícia - 2021)
+A) Certo
+B) Errado
+Gabarito: B) Errado
+
+Pergunta 117
+As associações só poderão ser compulsoriamente dissolvidas ou ter suas atividades suspensas por decisão judicial, exigindo-se, no primeiro caso, o trânsito em julgado. (Fonte: Cebraspe - PC/AL - Escrivão de Polícia - 2021)
+A) Certo
+B) Errado
+Gabarito: A) Certo
+
+Pergunta 118
+É inviolável o sigilo da correspondência e das comunicações telegráficas, de dados e das comunicações telefônicas, salvo, no último caso, por ordem judicial, nas hipóteses e na forma que a lei estabelecer para fins de investigação criminal ou instrução processual penal. (Fonte: Cebraspe - PF - Papiloscopista - 2021)
+A) Certo
+B) Errado
+Gabarito: A) Certo
+
+Pergunta 119
+Praticado o crime em estado de necessidade, o agente não é punido, embora a ilicitude da conduta permaneça intacta. (Fonte: Cebraspe - DEPEN - Agente Federal de Execução Penal - 2021)
+A) Certo
+B) Errado
+Gabarito: B) Errado
+
+Pergunta 120
+Considere que um indivíduo subtraia para si uma bicicleta, avaliada em R$ 300, pertencente a seu pai, de sessenta e dois anos de idade. Nessa situação hipotética, o indivíduo é isento de pena, por se tratar de crime contra o patrimônio praticado contra ascendente. (Fonte: Cebraspe - PC/DF - Agente de Polícia - 2021)
+A) Certo
+B) Errado
+Gabarito: B) Errado
+
+Pergunta 121
+A responsabilidade civil de concessionária de serviço público por danos causados a terceiros não usuários do serviço é objetiva. (Fonte: Cebraspe - PM/AL - Oficial - 2021)
+A) Certo
+B) Errado
+Gabarito: A) Certo
+
+Pergunta 122
+A segurança pública é dever do Estado, direito e responsabilidade de todos, e os municípios poderão constituir guardas municipais destinadas à proteção de seus bens, serviços e instalações. (Fonte: Cebraspe - PM/CE - Soldado - 2021)
+A) Certo
+B) Errado
+Gabarito: A) Certo
+
+Pergunta 123
+O crime de extorsão mediante sequestro é considerado crime hediondo, independentemente de resultar em morte ou lesão corporal grave. (Fonte: Cebraspe - PC/PB - Agente de Investigação - 2022)
+A) Certo
+B) Errado
+Gabarito: A) Certo
+
+Pergunta 124
+A prisão preventiva pode ser decretada como forma de antecipação de cumprimento de pena ou como decorrência imediata de investigação criminal. (Fonte: Cebraspe - PC/RO - Agente de Polícia - 2022)
+A) Certo
+B) Errado
+Gabarito: B) Errado
+
+Pergunta 125
+É assegurada, nos termos da lei, a prestação de assistência religiosa nas entidades civis e militares de internação coletiva. (Fonte: Cebraspe - PM/AL - Soldado Combatente - 2021)
+A) Certo
+B) Errado
+Gabarito: A) Certo
+
+Pergunta 126
+O atributo da presunção de legitimidade dos atos administrativos inverte o ônus da prova, transferindo ao particular o encargo de provar o defeito do ato. (Fonte: Cebraspe - PM/AL - Oficial - 2021)
+A) Certo
+B) Errado
+Gabarito: A) Certo
+
+Pergunta 127
+No crime de furto, a pena é aumentada de um terço se o crime é praticado durante o repouso noturno. (Fonte: Cebraspe - PM/CE - Soldado - 2021)
+A) Certo
+B) Errado
+Gabarito: A) Certo
+
+Pergunta 128
+O inquérito policial é público, assegurando-se o direito de acesso amplo aos seus autos a qualquer cidadão. (Fonte: Cebraspe - PC/PB - Escrivão de Polícia - 2022)
+A) Certo
+B) Errado
+Gabarito: B) Errado
+
+Pergunta 129
+A delegação do poder de polícia a pessoa jurídica de direito privado integrante da administração pública indireta e prestadora de serviço público em regime não concorrencial é constitucional. (Fonte: Cebraspe - PC/AL - Delegado de Polícia - 2022)
+A) Certo
+B) Errado
+Gabarito: A) Certo
+
+Pergunta 130
+O mandado de injunção será concedido sempre que a falta de norma regulamentadora torne inviável o exercício dos direitos e liberdades constitucionais e das prerrogativas inerentes à nacionalidade, à soberania e à cidadania. (Fonte: Cebraspe - PM/AL - Soldado Combatente - 2021)
+A) Certo
+B) Errado
+Gabarito: A) Certo
+
+Pergunta 131
+Considera-se em flagrante delito quem é perseguido, logo após a infração, pela autoridade, pelo ofendido ou por qualquer pessoa, em situação que faça presumir ser autor da infração. (Fonte: Cebraspe - PC/RO - Agente de Polícia - 2022)
+A) Certo
+B) Errado
+Gabarito: A) Certo
+
+Pergunta 132
+O crime de lesão corporal de natureza grave caracteriza-se quando da conduta resulta incapacidade para as ocupações habituais por mais de trinta dias. (Fonte: Cebraspe - PM/CE - Soldado - 2021)
+A) Certo
+B) Errado
+Gabarito: A) Certo
+
+Pergunta 133
+O ato administrativo nulo não pode ser convalidado, devendo ser anulado pela própria Administração ou pelo Poder Judiciário. (Fonte: Cebraspe - PC/PB - Agente de Investigação - 2022)
+A) Certo
+B) Errado
+Gabarito: A) Certo
+
+Pergunta 134
+A lei não prejudicará o direito adquirido, o ato jurídico perfeito e a expectativa de direito. (Fonte: Cebraspe - PM/AL - Soldado Combatente - 2021)
+A) Certo
+B) Errado
+Gabarito: B) Errado
+
+Pergunta 135
+Configura crime de resistência opor-se à execução de ato legal, mediante violência ou ameaça a funcionário competente para executá-lo ou a quem lhe esteja prestando auxílio. (Fonte: Cebraspe - PC/RO - Escrivão de Polícia - 2022)
+A) Certo
+B) Errado
+Gabarito: A) Certo
+
+Pergunta 136
+É vedada a decretação de prisão temporária em crimes que não sejam considerados hediondos ou equiparados a hediondos. (Fonte: Cebraspe - PC/PB - Agente de Investigação - 2022)
+A) Certo
+B) Errado
+Gabarito: B) Errado
+
+Pergunta 137
+A responsabilidade civil do Estado no caso de danos causados por omissão é, em regra, subjetiva, exigindo-se a comprovação de culpa ou dolo. (Fonte: Cebraspe - PM/AL - Oficial - 2021)
+A) Certo
+B) Errado
+Gabarito: A) Certo
+
+Pergunta 138
+Ninguém será considerado culpado até a prolação de sentença condenatória em segundo grau de jurisdição. (Fonte: Cebraspe - PM/CE - Soldado - 2021)
+A) Certo
+B) Errado
+Gabarito: B) Errado
+
+Pergunta 139
+A embriaguez, voluntária ou culposa, pelo álcool ou substância de efeitos análogos, exclui a imputabilidade penal. (Fonte: Cebraspe - PM/AL - Soldado Combatente - 2021)
+A) Certo
+B) Errado
+Gabarito: B) Errado
+
+Pergunta 140
+A casa é asilo inviolável do indivíduo, ninguém nela podendo penetrar sem consentimento do morador, salvo em caso de flagrante delito ou desastre, ou para prestar socorro, ou, durante o dia, por determinação judicial. (Fonte: Cebraspe - PM/AL - Soldado Combatente - 2021)
+A) Certo
+B) Errado
+Gabarito: A) Certo
+
+Pergunta 141
+A Internet das coisas (IoT) aumenta a quantidade e a complexidade dos dados por meio de novas formas e novas fontes de informações, influenciando diretamente na evolução de ambientes de big data. (Fonte: Cebraspe - PRF - Policial Rodoviário Federal - 2021)
+A) Certo
+B) Errado
+Gabarito: A) Certo
+
+Pergunta 142
+A transformação digital nas empresas engloba não apenas a digitalização de processos e de serviços, mas também a mudança na cultura da organização, adotando-se tecnologias inovadoras para melhorar o desempenho e o alcance dos resultados. (Fonte: Cebraspe - PRF - Policial Rodoviário Federal - 2021)
+A) Certo
+B) Errado
+Gabarito: A) Certo
+
+Pergunta 143
+A Defensoria Pública é instituição permanente, essencial à função jurisdicional do Estado, incumbindo-lhe, como expressão e instrumento do regime democrático, fundamentalmente, a orientação jurídica, a promoção dos direitos humanos e a defesa, em todos os graus, judicial e extrajudicial, dos direitos individuais e coletivos, de forma integral e gratuita, aos necessitados. (Fonte: Cebraspe - SERIS/AL - Agente Penitenciário - 2021)
+A) Certo
+B) Errado
+Gabarito: A) Certo
+
+Pergunta 144
+As funções institucionais do Ministério Público incluem a promoção, privativamente, da ação penal pública, na forma da lei. (Fonte: Cebraspe - SERIS/AL - Agente Penitenciário - 2021)
+A) Certo
+B) Errado
+Gabarito: A) Certo
+
+Pergunta 145
+O crime de corrupção passiva consuma-se ainda que o funcionário público não obtenha a vantagem indevida solicitada. (Fonte: Cebraspe - SERIS/AL - Agente Penitenciário - 2021)
+A) Certo
+B) Errado
+Gabarito: A) Certo
+
+Pergunta 146
+Constitui crime de peculato a conduta do funcionário público que, em razão do cargo, apropria-se de dinheiro, valor ou qualquer outro bem móvel, público ou particular, de que tem a posse. (Fonte: Cebraspe - SERIS/AL - Agente Penitenciário - 2021)
+A) Certo
+B) Errado
+Gabarito: A) Certo
+
+Pergunta 147
+A Declaração Universal dos Direitos Humanos prevê expressamente o direito de toda pessoa deixar qualquer país, inclusive o próprio, e a este regressar. (Fonte: Cebraspe - PRF - Policial Rodoviário Federal - 2021)
+A) Certo
+B) Errado
+Gabarito: A) Certo
+
+Pergunta 148
+A descentralização administrativa ocorre quando o Estado desempenha algumas de suas atribuições por meio de outras pessoas, e não pela sua administração direta. (Fonte: Cebraspe - PRF - Policial Rodoviário Federal - 2021)
+A) Certo
+B) Errado
+Gabarito: A) Certo
+
+Pergunta 149
+O Brasil se insere no sistema econômico internacional fundamentalmente como fornecedor de produtos de alto valor agregado para os países desenvolvidos. (Fonte: Cebraspe - PM/AL - Soldado Combatente - 2017)
+A) Certo
+B) Errado
+Gabarito: B) Errado
+
+Pergunta 150
+As altas taxas de mortalidade das zonas urbanas não afetam a expectativa de vida dos brasileiros, uma vez que ela continua se elevando. (Fonte: Cebraspe - PM/AL - Soldado Combatente - 2017)
+A) Certo
+B) Errado
+Gabarito: B) Errado
+
+Pergunta 161
+A respeito do inquérito policial e do processo penal, assinale a opção correta. (Fonte: Cebraspe - PM/SC - Oficial - 2023)
+A) O inquérito policial possui natureza administrativa e é conduzido pelo Ministério Público, responsável exclusivo pela investigação de infrações penais.
+B) No processo penal, a citação do réu por edital é regra geral, aplicável em todas as fases processuais para assegurar a ampla publicidade do ato.
+C) A prisão preventiva pode ser decretada de ofício pelo juiz, durante a fase de investigação policial, sem necessidade de provocação do Ministério Público ou da autoridade policial.
+D) O princípio da presunção de inocência, consagrado na Constituição Federal de 1988, garante que ninguém será considerado culpado até o trânsito em julgado de sentença penal condenatória.
+E) A confissão do acusado, prestada na fase policial sem a presença de advogado, possui valor probatório absoluto e é suficiente para fundamentar a condenação, independentemente de outras provas.
+Gabarito: D
+
+Pergunta 162
+Em relação à teoria do crime e à imputabilidade penal, assinale a opção correta. (Fonte: Cebraspe - PM/SC - Oficial - 2023)
+A) A coação física irresistível não exclui a culpabilidade do agente, sendo considerada apenas uma circunstância atenuante da pena.
+B) O erro de proibição inevitável isenta o agente de pena, pois exclui a potencial consciência da ilicitude, elemento integrante da culpabilidade.
+C) A embriaguez voluntária ou culposa exclui a imputabilidade penal, isentando o agente de pena pelos atos praticados durante o estado de embriaguez.
+D) A menoridade penal, fixada aos 18 anos, é um critério biopsicológico, exigindo-se a comprovação de que o menor, ao tempo do crime, era incapaz de entender o caráter ilícito do fato.
+E) O desenvolvimento mental incompleto ou retardado, por si só, isenta o agente de pena, independentemente de ter afetado a sua capacidade de entender o caráter ilícito do fato ao tempo da ação.
+Gabarito: B
+
+Pergunta 163
+No que se refere aos crimes contra a pessoa e contra o patrimônio, assinale a opção correta. (Fonte: Cebraspe - PM/SC - Oficial - 2023)
+A) O homicídio culposo ocorre quando o agente atua com a intenção de matar a vítima, mas o resultado morte não se consuma por circunstâncias alheias à sua vontade.
+B) O crime de furto é caracterizado pela subtração de coisa alheia móvel mediante o emprego de violência ou grave ameaça contra a pessoa.
+C) O latrocínio é um crime complexo que envolve o roubo seguido de morte, sendo a morte o objetivo principal do agente desde o início da ação criminosa.
+D) A extorsão mediante sequestro consuma-se no momento em que a vítima é privada de sua liberdade, com a finalidade de obter qualquer vantagem como condição ou preço do resgate.
+E) O crime de dano qualificado ocorre quando o agente destrói, inutiliza ou deteriora coisa alheia com emprego de substância inflamável ou explosiva, não importando o perigo comum.
+Gabarito: D
+
+Pergunta 164
+Com base na Constituição Federal de 1988 e no entendimento do Supremo Tribunal Federal (STF) a respeito da segurança pública, assinale a opção correta. (Fonte: Cebraspe - PM/SC - Oficial - 2023)
+A) As polícias penais, subordinadas ao Ministério da Justiça, são responsáveis pela segurança dos estabelecimentos penais federais, estaduais e municipais.
+B) A Polícia Federal destina-se a apurar infrações penais contra a ordem política e social ou em detrimento de bens, serviços e interesses da União, independentemente da repercussão interestadual ou internacional.
+C) As guardas municipais são forças policiais com competência originária para o policiamento ostensivo e a investigação de infrações penais comuns ocorridas nos limites territoriais do município.
+D) O financiamento da segurança pública é de responsabilidade exclusiva dos Estados e do Distrito Federal, vedada a destinação de recursos federais para a estruturação das polícias civis e militares.
+E) A segurança pública, dever do Estado, direito e responsabilidade de todos, é exercida para a preservação da ordem pública e da incolumidade das pessoas e do patrimônio, sendo as polícias militares e os corpos de bombeiros militares forças auxiliares e reserva do Exército.
+Gabarito: E
+
+Aqui está a 13ª remessa (Questões 171 a 180), mantendo o formato de múltipla escolha (A, B, C, D, E) com o gabarito oficial, focando nos temas mais cobrados em Direito Constitucional, Administrativo, Penal e Processo Penal nas provas de Oficiais e Praças do Cebraspe.
+
+Pergunta 171
+De acordo com o Código Penal Brasileiro, no que tange às causas de exclusão da ilicitude, assinale a opção correta. (Fonte: Cebraspe - PM/SC - Oficial - 2023)
+A) Considera-se em legítima defesa quem pratica o fato para salvar de perigo atual, que não provocou por sua vontade, nem podia de outro modo evitar, direito próprio ou alheio.
+B) O estado de necessidade pressupõe a existência de agressão injusta, atual ou iminente, a direito próprio ou de outrem.
+C) O estrito cumprimento de dever legal exime o funcionário público de qualquer responsabilização, mesmo em casos de excesso doloso.
+D) Não há crime quando o agente pratica o fato no exercício regular de direito, abrangendo essa excludente as condutas que a lei autoriza ou fomenta.
+E) As causas supralegais de exclusão de ilicitude não são admitidas no ordenamento jurídico brasileiro em razão do princípio da estrita legalidade.
+Gabarito: D
+
+Pergunta 172
+Acerca dos crimes contra a Administração Pública praticados por funcionário público, assinale a opção correta. (Fonte: Cebraspe - PM/SC - Oficial - 2023)
+A) A corrupção passiva exige a efetiva obtenção da vantagem indevida para a sua consumação, caracterizando-se como crime material.
+B) Configura prevaricação a conduta do funcionário público que exige, para si ou para outrem, vantagem indevida em razão da função.
+C) O crime de peculato-apropriação configura-se mesmo que o funcionário público não tenha a posse do dinheiro ou valor em razão do cargo.
+D) Retardar ou deixar de praticar indevidamente ato de ofício para satisfazer interesse ou sentimento pessoal caracteriza o crime de prevaricação.
+E) A condescendência criminosa ocorre quando o funcionário público apropria-se de bens apreendidos e que estavam sob a sua guarda.
+Gabarito: D
+
+Pergunta 173
+No âmbito do Direito Processual Penal, quanto ao inquérito policial, assinale a opção correta. (Fonte: Cebraspe - PM/SC - Oficial - 2023)
+A) O inquérito policial é indispensável para o oferecimento da denúncia pelo Ministério Público, não podendo este basear-se apenas em peças de informação.
+B) A autoridade policial não poderá mandar arquivar autos de inquérito policial, sendo essa atribuição exclusiva do juiz competente, a requerimento do Ministério Público.
+C) É permitido ao indiciado, ou a seu defensor, ter acesso a todos os documentos e provas ainda em fase de diligência, mesmo que isso prejudique a investigação.
+D) Nos crimes de ação penal pública condicionada à representação, a autoridade policial poderá instaurar o inquérito de ofício, independentemente de manifestação da vítima.
+E) O prazo para conclusão do inquérito policial é improrrogável em qualquer situação, devendo o investigado preso ser solto caso esse limite não seja respeitado.
+Gabarito: B
+
+Pergunta 174
+No que diz respeito à prisão em flagrante, assinale a opção correta. (Fonte: Cebraspe - PM/SC - Oficial - 2023)
+A) Qualquer pessoa do povo deve, obrigatoriamente, prender quem quer que seja encontrado em flagrante delito.
+B) Considera-se em flagrante delito quem é perseguido, logo após a infração, em situação que faça presumir ser ele o autor do crime.
+C) A apresentação espontânea do acusado perante a autoridade policial sempre ensejará a lavratura do auto de prisão em flagrante.
+D) A falta de testemunhas da infração impede a lavratura do auto de prisão em flagrante, devendo a autoridade liberar o conduzido.
+E) O flagrante forjado ou preparado pela autoridade policial, de forma a induzir o agente ao cometimento do crime, é plenamente legal e aceito pela jurisprudência.
+Gabarito: B
+
+Pergunta 175
+Com relação à organização do Estado e à repartição de competências na Constituição Federal, assinale a opção correta. (Fonte: Cebraspe - PM/SC - Oficial - 2023)
+A) É competência concorrente da União, dos Estados e do Distrito Federal legislar sobre trânsito e transporte.
+B) A competência residual para instituir impostos não previstos expressamente na Constituição é exclusiva dos Estados e do Distrito Federal.
+C) Compete privativamente à União legislar sobre direito penal, processual penal, civil, eleitoral e do trabalho.
+D) Os municípios possuem competência legislativa para regulamentar assuntos relacionados à organização das polícias civis estaduais.
+E) A defesa nacional, a segurança nacional e a organização das polícias militares são matérias de competência exclusiva dos Estados.
+Gabarito: C
+
+Pergunta 176
+Acerca dos princípios e disposições constitucionais sobre a Administração Pública, assinale a opção correta. (Fonte: Cebraspe - PM/SC - Oficial - 2023)
+A) A exigência de concurso público para provimento de cargos estende-se apenas à Administração Direta, sendo dispensada para as sociedades de economia mista.
+B) As funções de confiança destinam-se exclusivamente ao preenchimento de vagas por servidores efetivos, sendo os cargos em comissão de livre nomeação e exoneração por pessoas de dentro e de fora dos quadros.
+C) A remuneração dos servidores públicos pode ser vinculada ao salário mínimo, desde que haja autorização prévia na lei de diretrizes orçamentárias.
+D) O direito de greve no serviço público abrange todas as categorias, inclusive os servidores militares estaduais e as forças de segurança pública.
+E) A acumulação remunerada de cargos públicos é permitida como regra, sendo a proibição uma exceção apenas para os cargos do Poder Judiciário.
+Gabarito: B
+
+Pergunta 177
+Em relação aos Poderes Administrativos, assinale a opção correta. (Fonte: Cebraspe - PM/SC - Oficial - 2023)
+A) O poder vinculado confere ao administrador uma margem de liberdade para decidir, de acordo com critérios de conveniência e oportunidade, o melhor momento para praticar o ato.
+B) O poder disciplinar confere à Administração a prerrogativa de apurar infrações e aplicar penalidades a pessoas físicas ou jurídicas que não possuem qualquer vínculo específico com o Estado.
+C) O poder hierárquico possibilita à Administração estruturar os órgãos públicos, distribuir competências e revogar ou anular atos praticados por subordinados.
+D) O poder de polícia administrativa incide exclusivamente sobre a liberdade das pessoas, não tendo aplicação na restrição do uso de bens ou direitos patrimoniais.
+E) A avocação de competência, decorrente do poder hierárquico, deve ser a regra nas relações administrativas, não exigindo motivação ou fundamentação excepcional.
+Gabarito: C
+
+Pergunta 178
+Considerando a Lei de Improbidade Administrativa, assinale a opção correta. (Fonte: Cebraspe - PM/SC - Oficial - 2023)
+A) Apenas os agentes públicos efetivos ou comissionados podem ser responsabilizados por atos de improbidade, estando os particulares completamente excluídos da incidência da lei.
+B) A configuração do ato de improbidade administrativa que causa lesão ao erário exige a comprovação exclusiva de dolo, não mais admitindo a modalidade culposa.
+C) O mero exercício da função pública de forma inadequada ou com imperícia configura, de imediato, ato de improbidade por atentado aos princípios da Administração.
+D) As sanções de suspensão dos direitos políticos e ressarcimento ao erário podem ser aplicadas administrativamente pelas comissões disciplinares internas dos órgãos.
+E) O prazo prescricional para as ações de improbidade administrativa é imprescritível, independentemente da natureza da infração ou do cargo ocupado pelo agente.
+Gabarito: B
+
+Pergunta 179
+No que diz respeito ao controle da Administração Pública e à responsabilidade civil do Estado, assinale a opção correta. (Fonte: Cebraspe - PM/SC - Oficial - 2023)
+A) O controle judicial sobre os atos administrativos abrange tanto a análise da legalidade quanto do mérito administrativo (conveniência e oportunidade).
+B) O mandado de segurança é um instrumento de controle judicial destinado a anular atos discricionários sempre que o cidadão discordar da escolha do administrador.
+C) A responsabilidade civil do Estado por condutas comissivas adota a teoria do risco integral, não admitindo causas excludentes como culpa exclusiva da vítima ou força maior.
+D) O Estado responde objetivamente pelos danos causados a terceiros por seus agentes, assegurado o direito de regresso contra o responsável em casos de dolo ou culpa.
+E) O prazo para que o cidadão ajuíze ação de indenização contra a Fazenda Pública prescreve em um ano, contado a partir do ato ou fato que gerou o dano.
+Gabarito: D
+
+Pergunta 180
+Sobre as garantias e disposições processuais penais, assinale a opção correta. (Fonte: Cebraspe - PM/SC - Oficial - 2023)
+A) A busca e apreensão domiciliar pode ser cumprida em qualquer horário do dia ou da noite, desde que a autoridade policial possua o respectivo mandado judicial em mãos.
+B) A prisão preventiva pode ser decretada pelo juiz de ofício na fase da investigação policial, sem a necessidade de representação da autoridade ou requerimento do Ministério Público.
+C) São inadmissíveis, devendo ser desentranhadas do processo, as provas ilícitas, assim entendidas as obtidas em violação a normas constitucionais ou legais.
+D) O habeas corpus não pode ser impetrado por quem não for advogado, exigindo-se sempre a capacidade postulatória e o conhecimento técnico-jurídico.
+E) O interrogatório do réu deve ser o primeiro ato da audiência de instrução e julgamento processual, ocorrendo antes da oitiva das testemunhas de acusação e de defesa.
+Gabarito: C
+Pergunta 165
+Acerca da organização político-administrativa e das competências constitucionais, assinale a opção correta. (Fonte: Cebraspe - PM/SC - Oficial - 2023)
+A) A criação de novos Estados pode ocorrer mediante aprovação em referendo pela população diretamente interessada e por lei complementar da respectiva Assembleia Legislativa.
+B) É competência privativa da União legislar sobre direito civil, comercial, penal, processual, eleitoral, agrário, marítimo, aeronáutico, espacial e do trabalho.
+C) Os Territórios Federais integram a União e sua criação, transformação em Estado ou reintegração a Estado de origem independem de lei complementar.
+D) A exploração direta de atividade econômica pelo Estado é a regra na ordem econômica constitucional, justificada pela necessidade de garantir o desenvolvimento nacional.
+E) A competência comum da União, dos Estados, do Distrito Federal e dos Municípios inclui a proteção do meio ambiente e o combate à poluição, excluindo-se a fiscalização dessas atividades.
+Gabarito: B
+
+Pergunta 166
+Em relação aos direitos e garantias fundamentais, assinale a opção correta de acordo com a Constituição Federal de 1988 e a jurisprudência do STF. (Fonte: Cebraspe - PM/SC - Oficial - 2023)
+A) O mandado de segurança coletivo pode ser impetrado por partido político sem representação no Congresso Nacional, desde que a defesa envolva direitos políticos de seus filiados.
+B) A ação popular é o instrumento adequado para anular ato lesivo ao patrimônio público ou de entidade de que o Estado participe, à moralidade administrativa, ao meio ambiente e ao patrimônio histórico e cultural.
+C) O habeas data é cabível para assegurar o conhecimento de informações relativas à pessoa do impetrante, bem como para obter a retificação de dados de terceiros que afetem diretamente seus interesses.
+D) O mandado de injunção destina-se a garantir o exercício de direitos constitucionais que não dependam de norma regulamentadora para sua plena efetividade.
+E) A concessão de asilo político a estrangeiro perseguido por crime comum, cuja extradição seja solicitada pelo país de origem, é obrigatória, em respeito aos princípios das relações internacionais do Brasil.
+Gabarito: B
+
+Pergunta 167
+Acerca da administração pública e dos servidores públicos, assinale a opção correta. (Fonte: Cebraspe - PM/SC - Oficial - 2023)
+A) Os cargos, empregos e funções públicas são acessíveis aos brasileiros que preencham os requisitos estabelecidos em lei, bem como aos estrangeiros, na forma da lei.
+B) A acumulação remunerada de cargos públicos é permitida, em qualquer hipótese, desde que haja compatibilidade de horários e a soma das remunerações não ultrapasse o teto constitucional.
+C) A estabilidade do servidor público nomeado para cargo de provimento efetivo em virtude de concurso público é alcançada após dois anos de efetivo exercício.
+D) A revisão geral anual da remuneração dos servidores públicos far-se-á sempre na mesma data e sem distinção de índices, sendo vedada a vinculação a índices de preços, em qualquer caso.
+E) O exercício do direito de greve pelos servidores públicos civis é assegurado e regulamentado pela Consolidação das Leis do Trabalho (CLT), aplicando-se subsidiariamente aos servidores públicos militares.
+Gabarito: A
+
+Pergunta 168
+No que se refere ao controle da administração pública e à improbidade administrativa, assinale a opção correta. (Fonte: Cebraspe - PM/SC - Oficial - 2023)
+A) O controle externo da administração pública é exercido exclusivamente pelo Poder Judiciário, mediante o julgamento de ações civis públicas e de improbidade administrativa.
+B) O Tribunal de Contas da União, órgão auxiliar do Congresso Nacional, tem competência para sustar diretamente a execução de contratos administrativos que apresentem irregularidades graves.
+C) A ação de improbidade administrativa prescreve em cinco anos após o término do exercício de mandato, de cargo em comissão ou de função de confiança, não admitindo suspensão ou interrupção do prazo.
+D) O sucessor daquele que causar lesão ao patrimônio público ou se enriquecer ilicitamente não está sujeito às cominações da Lei de Improbidade Administrativa, pois a responsabilidade é pessoal e intransferível.
+E) As penalidades previstas na Lei de Improbidade Administrativa incluem o ressarcimento integral do dano, se houver, a perda da função pública, a suspensão dos direitos políticos e o pagamento de multa civil.
+Gabarito: E
+
+Pergunta 169
+Com relação aos poderes administrativos e aos atos administrativos, assinale a opção correta. (Fonte: Cebraspe - PM/SC - Oficial - 2023)
+A) O poder disciplinar confere à administração pública a prerrogativa de punir infrações cometidas por particulares não sujeitos à sua disciplina interna.
+B) O poder de polícia administrativa incide, predominantemente, sobre bens, direitos e atividades, enquanto o poder de polícia judiciária recai sobre as pessoas.
+C) A anulação de ato administrativo ocorre por razões de conveniência e oportunidade, produzindo efeitos prospectivos (ex nunc) para resguardar os direitos de terceiros de boa-fé.
+D) A revogação de ato administrativo pode ser determinada pelo Poder Judiciário, no exercício do controle de mérito, quando o ato se revelar inoportuno ou inconveniente ao interesse público.
+E) A imperatividade é atributo presente em todos os atos administrativos, impondo obrigação ao particular independentemente de sua concordância, a exemplo das licenças e autorizações.
+Gabarito: B
+
+Pergunta 170
+Considerando a legislação processual penal, assinale a opção correta a respeito da prisão, das medidas cautelares e da prova. (Fonte: Cebraspe - PM/SC - Oficial - 2023)
+A) A interceptação telefônica pode ser determinada pelo juiz, de ofício ou a requerimento das partes, para investigação criminal ou instrução processual civil.
+B) A prova pericial, consistente em exame de corpo de delito, é dispensável quando a confissão do acusado e o depoimento de testemunhas comprovarem a materialidade do crime que deixa vestígios.
+C) A prisão temporária é cabível em qualquer fase da persecução penal, desde que necessária para a garantia da ordem pública e por conveniência da instrução criminal.
+D) As medidas cautelares diversas da prisão poderão ser aplicadas isolada ou cumulativamente, sendo a prisão preventiva a medida de ultima ratio, cabível quando outras se revelarem insuficientes.
+E) O juiz não pode indeferir, em qualquer hipótese, a produção de prova requerida pela defesa, em observância ao princípio da ampla defesa, ainda que considere a prova irrelevante, impertinente ou protelatória.
+Gabarito: D
+
+Pergunta 181
+Sobre as disposições constitucionais relativas à Segurança Pública e às Forças Armadas, assinale a opção correta. (Fonte: Cebraspe - PM/SC - Oficial - 2023)
+A) O Corpo de Bombeiros Militar, além da execução de atividades de defesa civil, exerce a função de polícia judiciária militar.
+B) As polícias militares e os corpos de bombeiros militares, forças auxiliares e reserva do Exército, subordinam-se, juntamente com as polícias civis, aos Governadores dos Estados e do Distrito Federal.
+C) A Polícia Federal é subordinada diretamente ao Ministério da Defesa, sendo considerada uma força armada em tempos de guerra.
+D) A remuneração dos servidores policiais deve ocorrer exclusivamente mediante vencimento básico, acrescido de vantagens e gratificações por produtividade.
+E) Os municípios estão proibidos de constituir guardas municipais, sendo a proteção de seus bens e serviços dever exclusivo da Polícia Militar.
+Gabarito: B
+
+Pergunta 182
+No que concerne aos direitos e garantias fundamentais e aos remédios constitucionais, assinale a opção correta. (Fonte: Cebraspe - PM/SC - Oficial - 2023)
+A) O mandado de segurança é gratuito, diferentemente do habeas corpus e do habeas data, que exigem o pagamento de custas judiciais.
+B) Qualquer cidadão é parte legítima para propor ação popular que vise a anular ato lesivo ao patrimônio público, ficando o autor, salvo comprovada má-fé, isento de custas judiciais.
+C) O habeas data pode ser utilizado para a obtenção de informações de caráter público que não digam respeito à pessoa do impetrante, quando o Estado negar acesso.
+D) O mandado de injunção destina-se a suspender os efeitos de lei inconstitucional que prejudique direitos de minorias no país.
+E) A extradição de brasileiro nato é permitida constitucionalmente nos casos de envolvimento comprovado em tráfico ilícito de entorpecentes.
+Gabarito: B
+
+Pergunta 183
+A respeito da organização político-administrativa do Estado brasileiro, assinale a opção correta. (Fonte: Cebraspe - PM/SC - Oficial - 2023)
+A) Os Territórios Federais são entes federativos autônomos, possuindo capacidade de auto-organização, autogoverno e autoadministração.
+B) A decretação de intervenção federal em um Estado-membro é medida de regra, dispensando a oitiva dos Conselhos da República e de Defesa Nacional.
+C) A criação, a incorporação, a fusão e o desmembramento de Municípios far-se-ão por lei estadual, dentro do período determinado por Lei Complementar Federal.
+D) Compete concorrentemente à União, aos Estados e ao Distrito Federal legislar sobre trânsito, transporte e telecomunicações.
+E) O Distrito Federal não pode ser dividido em Municípios, cabendo-lhe os impostos estaduais, mas não os impostos municipais.
+Gabarito: C
+
+Pergunta 184
+Sobre a nacionalidade e os direitos políticos na Constituição Federal de 1988, assinale a opção correta. (Fonte: Cebraspe - PM/SC - Oficial - 2023)
+A) São brasileiros natos os nascidos no estrangeiro de pai brasileiro ou de mãe brasileira, desde que ambos estejam a serviço da República Federativa do Brasil.
+B) O alistamento eleitoral e o voto são facultativos para os analfabetos, para os maiores de setenta anos e para os maiores de dezesseis e menores de dezoito anos.
+C) É privativo de brasileiro nato o cargo de Ministro do Superior Tribunal de Justiça (STJ).
+D) O militar alistável é elegível; se contar com menos de dez anos de serviço, deverá ser agregado pela autoridade superior e passará automaticamente, no ato da diplomação, para a inatividade.
+E) A cassação de direitos políticos é permitida nos casos de improbidade administrativa e condenação criminal transitada em julgado.
+Gabarito: B
+
+Pergunta 185
+Acerca da organização da Administração Pública (Direta e Indireta), assinale a opção correta. (Fonte: Cebraspe - PM/SC - Oficial - 2023)
+A) As empresas públicas são pessoas jurídicas de direito público criadas por lei para explorar atividade econômica de interesse estatal.
+B) A descentralização ocorre quando a Administração Pública cria órgãos dentro de sua própria estrutura hierárquica para distribuir competências.
+C) As autarquias possuem personalidade jurídica própria, patrimônio e receita próprios, e são criadas exclusivamente por meio de lei específica.
+D) O consórcio público adquire sempre personalidade jurídica de direito privado, independentemente do que previr a sua lei de criação.
+E) As sociedades de economia mista devem ser organizadas sob qualquer forma societária admitida em direito, não se limitando às sociedades anônimas.
+Gabarito: C
+
+Pergunta 186
+No que tange aos atos administrativos, seus atributos e sua extinção, assinale a opção correta. (Fonte: Cebraspe - PM/SC - Oficial - 2023)
+A) A presunção de legitimidade é atributo exclusivo dos atos administrativos vinculados, não incidindo sobre os atos discricionários.
+B) A revogação do ato administrativo ocorre por motivo de conveniência ou oportunidade e produz efeitos retroativos (ex tunc).
+C) O Poder Judiciário não pode revogar atos administrativos do Poder Executivo, sendo o controle judicial restrito à legalidade do ato (anulação).
+D) A imperatividade está presente em todos os atos administrativos, a exemplo das certidões e dos atestados emitidos por órgãos públicos.
+E) A anulação de um ato administrativo ilegal depende de provocação do interessado, não podendo a Administração agir de ofício.
+Gabarito: C
+
+Pergunta 187
+Sobre os poderes e deveres dos administradores públicos, assinale a opção correta. (Fonte: Cebraspe - PM/SC - Oficial - 2023)
+A) O poder regulamentar permite ao Chefe do Poder Executivo inovar originariamente na ordem jurídica, criando direitos e obrigações não previstos em lei.
+B) O poder disciplinar confere à Administração a capacidade de investigar infrações e aplicar punições, englobando sanções criminais de privação de liberdade.
+C) O poder de polícia administrativa incide essencialmente sobre bens, direitos ou atividades, ao passo que a polícia judiciária atua com foco na pessoa do infrator.
+D) A delegação e a avocação de competências decorrem exclusivamente do poder disciplinar da Administração.
+E) O poder vinculado concede ao agente público a prerrogativa de avaliar a oportunidade e a conveniência antes de decidir.
+Gabarito: C
+
+Pergunta 188
+Acerca da Lei de Improbidade Administrativa (Lei nº 8.429/1992 e suas atualizações), assinale a opção correta. (Fonte: Cebraspe - PM/SC - Oficial - 2023)
+A) A condenação por improbidade administrativa exige a comprovação exclusiva de dolo para todas as três tipologias de atos (enriquecimento ilícito, lesão ao erário e ofensa aos princípios).
+B) O agente público que age com culpa grave, causando prejuízo milionário ao erário público, responde por improbidade administrativa na modalidade culposa.
+C) As penas da lei de improbidade administrativa, por sua gravidade, substituem as sanções penais, impedindo que o servidor seja processado criminalmente pelo mesmo fato.
+D) Particulares que não exercem função pública não podem figurar no polo passivo de uma ação de improbidade, mesmo que induzam ou concorram para a prática do ato.
+E) O prazo de prescrição para ajuizamento da ação de improbidade administrativa é de três anos, contados da ocorrência do fato.
+Gabarito: A
+
+Pergunta 189
+No contexto da responsabilidade civil do Estado, assinale a opção correta. (Fonte: Cebraspe - PM/SC - Oficial - 2023)
+A) A responsabilidade civil das pessoas jurídicas de direito privado prestadoras de serviço público é subjetiva, exigindo a prova de dolo ou culpa do agente.
+B) No direito brasileiro, adotou-se a teoria do risco integral como regra para a responsabilidade extracontratual do Estado, não se admitindo excludentes.
+C) Para que o Estado exerça o direito de regresso contra o agente público causador do dano, é imprescindível a comprovação de dolo ou culpa por parte do servidor.
+D) O Estado não responde pelos danos causados por presidiários foragidos, em nenhuma hipótese, por se tratar de fato de terceiro.
+E) A responsabilidade objetiva do Estado aplica-se apenas aos danos causados a usuários diretos do serviço público, excluindo-se terceiros não usuários.
+Gabarito: C
+
+Pergunta 190
+Com relação aos agentes públicos e ao regime constitucional que lhes é aplicável, assinale a opção correta. (Fonte: Cebraspe - PM/SC - Oficial - 2023)
+A) As funções de confiança e os cargos em comissão destinam-se exclusivamente às atribuições de direção, chefia e assessoramento.
+B) A regra de vedação de acumulação remunerada de cargos públicos abrange autarquias e empresas públicas, mas exclui as sociedades de economia mista.
+C) O subsídio dos membros de Poder, do detentor de mandato eletivo e dos Secretários de Estado pode ser acrescido de adicional de tempo de serviço.
+D) O prazo de validade do concurso público será de até dois anos, prorrogável ilimitadamente por iguais períodos, a critério da Administração.
+E) O servidor público estável apenas perderá o cargo em virtude de sentença judicial transitada em julgado, não existindo possibilidade de perda na via administrativa.
+Gabarito: A
+
+Pergunta 191
+Sobre o controle de constitucionalidade no sistema brasileiro, assinale a opção correta. (Fonte: Cebraspe - PM/SC - Oficial - 2023)
+A) O controle difuso de constitucionalidade só pode ser exercido pelo Supremo Tribunal Federal, sendo vedado aos juízes de primeira instância.
+B) A Ação Direta de Inconstitucionalidade (ADI) pode ser proposta por qualquer cidadão brasileiro no pleno gozo de seus direitos políticos.
+C) As Súmulas Vinculantes, aprovadas por dois terços dos membros do STF, têm efeito vinculante em relação aos demais órgãos do Poder Judiciário e à administração pública direta e indireta.
+D) O controle preventivo de constitucionalidade ocorre exclusivamente no âmbito do Poder Executivo, através do poder de veto do Presidente da República.
+E) O Governador de Estado possui legitimidade universal para propor ADI, não precisando demonstrar pertinência temática com as funções de seu cargo.
+Gabarito: C
+
+Pergunta 192
+Em matéria de bens públicos, assinale a opção correta. (Fonte: Cebraspe - PM/SC - Oficial - 2023)
+A) Os bens públicos de uso comum do povo, como ruas e praias, são passíveis de alienação, independentemente de prévia desafetação.
+B) Os bens dominicais são inalienáveis e imprescritíveis, servindo exclusivamente para o funcionamento direto de serviços públicos.
+C) É permitida a usucapião de bens imóveis públicos pertencentes à Administração Indireta (sociedades de economia mista) não afetados à prestação de serviços públicos.
+D) A afetação é o ato ou fato que retira a destinação pública de um bem, transferindo-o para a categoria de bens dominicais.
+E) O uso de um bem público de uso comum do povo por um particular de forma privativa exige outorga do poder público, como autorização, permissão ou concessão de uso.
+Gabarito: E
+
+Pergunta 193
+A respeito do processo administrativo federal (Lei nº 9.784/1999), assinale a opção correta. (Fonte: Cebraspe - PM/SC - Oficial - 2023)
+A) O recurso administrativo depende, como regra geral, do recolhimento de preparo (pagamento de taxas) para ser conhecido.
+B) A competência administrativa é irrenunciável e se exerce pelos órgãos a que foi atribuída como própria, salvo os casos de delegação e avocação legalmente admitidos.
+C) É permitido que a decisão de recursos administrativos seja objeto de delegação para instâncias inferiores dentro do mesmo órgão.
+D) A Administração tem o prazo decadencial de dois anos para anular os atos administrativos de que decorram efeitos favoráveis para os destinatários.
+E) Um servidor pode atuar no processo administrativo mesmo sendo cônjuge de quem litiga no feito, desde que assine termo de imparcialidade.
+Gabarito: B
+
+Pergunta 194
+Acerca da intervenção do Estado na propriedade e domínio econômico, assinale a opção correta. (Fonte: Cebraspe - PM/SC - Oficial - 2023)
+A) A desapropriação por necessidade ou utilidade pública far-se-á, via de regra, mediante justa e prévia indenização em títulos da dívida pública.
+B) A requisição administrativa, utilizável em casos de perigo público iminente, assegura ao proprietário indenização prévia e em dinheiro.
+C) O tombamento é forma de intervenção do Estado na propriedade que retira do particular a titularidade do bem, transferindo-o ao patrimônio histórico nacional.
+D) A servidão administrativa é direito real de uso de natureza pública instituído sobre coisa alheia, mediante indenização caso haja efetivo prejuízo.
+E) O confisco de glebas onde se cultivem plantas psicotrópicas ilegais enseja indenização ao proprietário equivalente ao valor da terra nua.
+Gabarito: D
+
+Pergunta 195
+Sobre os mecanismos de defesa do Estado e das instituições democráticas, assinale a opção correta. (Fonte: Cebraspe - PM/SC - Oficial - 2023)
+A) O Estado de Defesa não pode ser prorrogado em hipótese alguma, tendo um prazo máximo de duração de sessenta dias ininterruptos.
+B) A decretação do Estado de Sítio pelo Presidente da República dispensa a aprovação prévia e manifestação do Congresso Nacional em caso de declaração de estado de guerra.
+C) O tempo de duração do Estado de Defesa não será superior a trinta dias, podendo ser prorrogado uma vez, por igual período, se persistirem as razões que o justificaram.
+D) Durante o Estado de Defesa, não há possibilidade de decretação de restrições aos direitos de reunião ou de sigilo de correspondência.
+E) O Conselho de Defesa Nacional e o Conselho da República são órgãos com poder deliberativo e executório, cujas decisões vinculam o Presidente da República.
+Gabarito: C
+
+Pergunta 196
+Acerca do Poder Judiciário e suas atribuições constitucionais, assinale a opção correta. (Fonte: Cebraspe - PM/SC - Oficial - 2023)
+A) Compete ao Superior Tribunal de Justiça (STJ) processar e julgar, originariamente, o Presidente da República nas infrações penais comuns.
+B) O Conselho Nacional de Justiça (CNJ) detém competência para exercer o controle do mérito das decisões jurisdicionais emanadas por juízes e tribunais.
+C) A Súmula Vinculante do STF é de observância obrigatória por todos os órgãos do Poder Judiciário, do Poder Executivo e do Poder Legislativo em sua típica função de legislar.
+D) O Supremo Tribunal Federal compõe-se de onze Ministros, escolhidos dentre cidadãos com mais de trinta e cinco e menos de setenta e cinco anos de idade, de notável saber jurídico e reputação ilibada.
+E) Compete à Justiça Militar processar e julgar civis em tempos de paz e guerra, sempre que houver crime cometido no interior de uma organização militar estadual.
+Gabarito: D
+
+Pergunta 197
+No que diz respeito aos serviços públicos, assinale a opção correta. (Fonte: Cebraspe - PM/SC - Oficial - 2023)
+A) A concessão de serviço público deve ser feita sempre mediante licitação prévia, não se admitindo dispensa de licitação para a transferência dessa prestação a particulares.
+B) A permissão de serviço público tem natureza precária, sendo formalizada por meio de contrato de adesão, mediante licitação.
+C) O princípio da continuidade dos serviços públicos proíbe, em caráter absoluto, que a concessionária interrompa o serviço em caso de inadimplência do usuário.
+D) A encampação é a retomada do serviço público pelo poder concedente durante o prazo da concessão, motivada por inexecução culposa da concessionária.
+E) A caducidade da concessão ocorre exclusivamente pelo advento do termo final estipulado no contrato de prestação de serviços.
+Gabarito: B
+
+Pergunta 198
+Sobre o processo legislativo descrito na Constituição Federal, assinale a opção correta. (Fonte: Cebraspe - PM/SC - Oficial - 2023)
+A) As Medidas Provisórias podem dispor sobre matéria relativa a direito penal, processual penal e processual civil, desde que justificada a urgência e a relevância.
+B) A Proposta de Emenda à Constituição (PEC) será discutida e votada em cada Casa do Congresso Nacional, em dois turnos, considerando-se aprovada se obtiver três quintos dos votos dos respectivos membros.
+C) O Presidente da República não possui competência constitucional para solicitar urgência na apreciação de projetos de lei de sua iniciativa.
+D) As leis complementares são aprovadas por maioria simples dos votos dos presentes na sessão, desde que esteja presente a maioria absoluta de seus membros.
+E) Se o Presidente da República vetar um projeto de lei, o Congresso Nacional só poderá rejeitar o veto pelo voto de três quintos dos Deputados e Senadores.
+Gabarito: B
+
+Pergunta 199
+Acerca dos agentes públicos e da responsabilidade administrativa, assinale a opção correta. (Fonte: Cebraspe - PM/SC - Oficial - 2023)
+A) A reintegração é a reinvestidura do servidor estável no cargo anteriormente ocupado, quando invalidada a sua demissão por decisão administrativa ou judicial, sem direito ao ressarcimento das vantagens.
+B) A responsabilidade civil, penal e administrativa do servidor público são esferas absolutamente independentes, exceto quando há absolvição penal por negativa do fato ou da autoria.
+C) A readaptação é forma de provimento originário, aplicada quando o servidor sofre limitação em sua capacidade física ou mental, incompatível com o cargo que ocupa.
+D) O tempo de contribuição federal, estadual ou municipal não será computado para efeito de aposentadoria e disponibilidade no serviço público.
+E) É permitida a aplicação de penalidade disciplinar de demissão sem a prévia instauração de processo administrativo disciplinar (PAD) em casos de abandono de cargo comprovado por folha de ponto.
+Gabarito: B
+
+Pergunta 200
+Sobre o controle legislativo (parlamentar) exercido sobre a Administração Pública, assinale a opção correta. (Fonte: Cebraspe - PM/SC - Oficial - 2023)
+A) O Congresso Nacional pode sustar os atos normativos do Poder Executivo que exorbitem do poder regulamentar ou dos limites de delegação legislativa.
+B) As Comissões Parlamentares de Inquérito (CPIs) detêm o poder de decretar a prisão preventiva de investigados, bem como autorizar buscas e apreensões domiciliares.
+C) O controle externo contábil, financeiro e orçamentário da União será exercido pelo Tribunal de Contas da União (TCU) isoladamente, sem qualquer subordinação ou vínculo com o Congresso Nacional.
+D) As decisões do Tribunal de Contas da União de que resulte imputação de débito ou multa terão eficácia de título executivo judicial, dispensando execução prévia na Justiça.
+E) É competência privativa do Senado Federal julgar anualmente as contas prestadas pelo Presidente da República e apreciar os relatórios sobre a execução dos planos de governo.
+Gabarito: A
